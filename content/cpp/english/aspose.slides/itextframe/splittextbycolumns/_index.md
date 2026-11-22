@@ -3,7 +3,7 @@ title: SplitTextByColumns()
 second_title: Aspose.Slides for C++ API Reference
 description: Splits the text content of the ITextFrame into an array of strings,  where each element corresponds to a separate text column within the frame.
 type: docs
-weight: 118
+weight: 131
 url: /aspose.slides/itextframe/splittextbycolumns/
 ---
 ## ITextFrame::SplitTextByColumns() method

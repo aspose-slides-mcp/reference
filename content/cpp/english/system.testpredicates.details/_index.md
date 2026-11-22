@@ -3,7 +3,7 @@ title: "System::TestPredicates::Details"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::TestPredicates::Details namespace"
 type: docs
-weight: 950
+weight: 989
 url: /system.testpredicates.details/
 ---
 

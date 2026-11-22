@@ -3,7 +3,7 @@ title: IAxis
 second_title: Aspose.Slides for C++ API Reference
 description: Encapsulates the object that represents a chart's axis.
 type: docs
-weight: 534
+weight: 547
 url: /aspose.slides.charts/iaxis/
 ---
 ## IAxis class

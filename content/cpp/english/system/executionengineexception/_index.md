@@ -3,7 +3,7 @@ title: ExecutionEngineException
 second_title: Aspose.Slides for C++ API Reference
 description: ExecutionEngineException typedef
 type: docs
-weight: 4161
+weight: 4265
 url: /system/executionengineexception/
 ---
 ## ExecutionEngineException typedef

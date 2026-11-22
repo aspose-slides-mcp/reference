@@ -3,7 +3,7 @@ title: "System::TestPredicates::Details::SharedPtrAsserts"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::TestPredicates::Details::SharedPtrAsserts namespace"
 type: docs
-weight: 963
+weight: 1002
 url: /system.testpredicates.details.sharedptrasserts/
 ---
 
@@ -34,6 +34,7 @@ url: /system.testpredicates.details.sharedptrasserts/
 | testing::AssertionResult [NotNullAreEqual](./notnullareequal/)(const char \*, const char \*, const [SharedPtr](../system/sharedptr/)\<[System::Collections::BitArray](../system.collections/bitarray/)\>&, const [SharedPtr](../system/sharedptr/)\<[System::Collections::BitArray](../system.collections/bitarray/)\>&) | Equal-compares bit arrays. |
 | testing::AssertionResult [NotNullAreEqual](./notnullareequal/)(const char \*, const char \*, const [SharedPtr](../system/sharedptr/)\<[System::Collections::Specialized::StringCollection](../system.collections.specialized/stringcollection/)\>&, const [SharedPtr](../system/sharedptr/)\<[System::Collections::Specialized::StringCollection](../system.collections.specialized/stringcollection/)\>&) | Equal-compares string collections. |
 | testing::AssertionResult [NotNullAreEqual](./notnullareequal/)(const char \*, const char \*, const [SharedPtr](../system/sharedptr/)\<[System::Collections::Generic::ICollection](../system.collections.generic/icollection/)\<T\>\>&, const [SharedPtr](../system/sharedptr/)\<[System::Collections::Generic::ICollection](../system.collections.generic/icollection/)\<T\>\>&) | Equal-compares abstract collections. |
+| testing::AssertionResult [NotNullAreEqual](./notnullareequal/)(const char \*, const char \*, const [SharedPtr](../system/sharedptr/)\<[System::Collections::Generic::IReadOnlyCollection](../system.collections.generic/ireadonlycollection/)\<T\>\>&, const [SharedPtr](../system/sharedptr/)\<[System::Collections::Generic::IReadOnlyCollection](../system.collections.generic/ireadonlycollection/)\<T\>\>&) | Equal-compares abstract collections. |
 | testing::AssertionResult [NotNullAreEqual](./notnullareequal/)(const char \*, const char \*, const [SharedPtr](../system/sharedptr/)\<[Object](../system/object/)\>&, const [SharedPtr](../system/sharedptr/)\<[Object](../system/object/)\>&) | Equal-compares two [Object](../system/object/) types. |
 | testing::AssertionResult [NotNullAreEqual](./notnullareequal/)(const char \*, const char \*, const [SharedPtr](../system/sharedptr/)\<T1\>&, const [SharedPtr](../system/sharedptr/)\<T2\>&) | Equal-compares unknown types. |
 | **bool** [NotNullAreEqualHelper](./notnullareequalhelper/)(const [SharedPtr](../system/sharedptr/)\<[System::Collections::Generic::ICollection](../system.collections.generic/icollection/)\<T\>\>&, const [SharedPtr](../system/sharedptr/)\<[System::Collections::Generic::ICollection](../system.collections.generic/icollection/)\<T\>\>&) | Equal-compares abstract collections. |

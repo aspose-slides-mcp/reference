@@ -3,7 +3,7 @@ title: Chart
 second_title: Aspose.Slides for C++ API Reference
 description: Represents an graphic chart on a slide.
 type: docs
-weight: 53
+weight: 66
 url: /aspose.slides.charts/chart/
 ---
 ## Chart class

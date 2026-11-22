@@ -3,7 +3,7 @@ title: ChartTitle
 second_title: Aspose.Slides for C++ API Reference
 description: Represents chart title properties.
 type: docs
-weight: 326
+weight: 339
 url: /aspose.slides.charts/charttitle/
 ---
 ## ChartTitle class

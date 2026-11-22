@@ -3,7 +3,7 @@ title: ChartPlotArea
 second_title: Aspose.Slides for C++ API Reference
 description: Represents rectangle where chart should be plotted.
 type: docs
-weight: 248
+weight: 261
 url: /aspose.slides.charts/chartplotarea/
 ---
 ## ChartPlotArea class

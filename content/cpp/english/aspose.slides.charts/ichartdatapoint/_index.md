@@ -3,7 +3,7 @@ title: IChartDataPoint
 second_title: Aspose.Slides for C++ API Reference
 description: Represents series data point.
 type: docs
-weight: 677
+weight: 703
 url: /aspose.slides.charts/ichartdatapoint/
 ---
 ## IChartDataPoint class
@@ -29,8 +29,12 @@ class IChartDataPoint : public Aspose::Slides::Charts::IActualLayout
 | virtual **float** [get_ActualWidth](../iactuallayout/get_actualwidth/)() | Specifies actual width of the chart element. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
 | virtual **float** [get_ActualX](../iactuallayout/get_actualx/)() | Specifies actual x location (left) of the chart element relative to the left top corner of the chart. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
 | virtual **float** [get_ActualY](../iactuallayout/get_actualy/)() | Specifies actual top of the chart element relative to the left top corner of the chart. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
-| virtual [System::SharedPtr](../../system/sharedptr/)\<[IDoubleChartValue](../idoublechartvalue/)\> [get_BubbleSize](./get_bubblesize/)() | Returns the bubble size of chart data point. Read-only [IDoubleChartValue](../idoublechartvalue/). |
-| virtual [System::SharedPtr](../../system/sharedptr/)\<[IDoubleChartValue](../idoublechartvalue/)\> [get_ColorValue](./get_colorvalue/)() | Returns the color value of chart data point. Used with Map charts. Read-only [IDoubleChartValue](../idoublechartvalue/). |
+| virtual [System::SharedPtr](../../system/sharedptr/)\<[IDoubleChartValue](../idoublechartvalue/)\> [get_BubbleSize](./get_bubblesize/)() | Gets the bubble size of a chart data point. Read-only [IDoubleChartValue](../idoublechartvalue/). |
+| virtual [System::SharedPtr](../../system/sharedptr/)\<[ICachedChartValue](../icachedchartvalue/)\> [get_CachedBubbleSize](./get_cachedbubblesize/)() | Gets the cached bubble size of a chart data point. Read-only [ICachedChartValue](../icachedchartvalue/). |
+| virtual [System::SharedPtr](../../system/sharedptr/)\<[ICachedChartValue](../icachedchartvalue/)\> [get_CachedValue](./get_cachedvalue/)() | Gets the cached value of a chart data point. Read-only [ICachedChartValue](../icachedchartvalue/). |
+| virtual [System::SharedPtr](../../system/sharedptr/)\<[ICachedChartValue](../icachedchartvalue/)\> [get_CachedXValue](./get_cachedxvalue/)() | Gets the cached X value of a chart data point. Read-only [ICachedChartValue](../icachedchartvalue/). |
+| virtual [System::SharedPtr](../../system/sharedptr/)\<[ICachedChartValue](../icachedchartvalue/)\> [get_CachedYValue](./get_cachedyvalue/)() | Gets the cached Y value of a chart data point. Read-only [ICachedChartValue](../icachedchartvalue/). |
+| virtual [System::SharedPtr](../../system/sharedptr/)\<[IDoubleChartValue](../idoublechartvalue/)\> [get_ColorValue](./get_colorvalue/)() | Gets the color value of a chart data point. Used with Map charts. Read-only [IDoubleChartValue](../idoublechartvalue/). |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartDataPointLevel](../ichartdatapointlevel/)\> [get_DataPointLevel](./get_datapointlevel/)(**int32_t**) | Returns a data point level at the specified index. Applied for Treeamp and Sunburst series. Data point levels indexing is zero-based. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartDataPointLevelsManager](../ichartdatapointlevelsmanager/)\> [get_DataPointLevels](./get_datapointlevels/)() | Returns container of data point levels. Applied for Treeamp and Sunburst series. Data point levels indexing is zero-based. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IErrorBarsCustomValues](../ierrorbarscustomvalues/)\> [get_ErrorBarsCustomValues](./get_errorbarscustomvalues/)() | Represents series error bars values in case of Custom value type. Read-only [IErrorBarsCustomValues](../ierrorbarscustomvalues/). |
@@ -43,10 +47,10 @@ class IChartDataPoint : public Aspose::Slides::Charts::IActualLayout
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IMarker](../imarker/)\> [get_Marker](./get_marker/)() | Specifies a data marker. Read-only [IMarker](../imarker/). |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[ILegendEntryProperties](../ilegendentryproperties/)\> [get_RelatedLegendEntry](./get_relatedlegendentry/)() | Properties of corresponding legend entry in case of chart type from this list: [ChartType::BarOfPie](../charttype/), [ChartType::ExplodedPie](../charttype/), [ChartType::ExplodedPie3D](../charttype/), [ChartType::Pie](../charttype/), [ChartType::Pie3D](../charttype/), [ChartType::PieOfPie](../charttype/). Read-only [ILegendEntryProperties](../ilegendentryproperties/). |
 | virtual **bool** [get_SetAsTotal](./get_setastotal/)() | Sets data point as total. Applied for Waterfall series type only. |
-| virtual [System::SharedPtr](../../system/sharedptr/)\<[IDoubleChartValue](../idoublechartvalue/)\> [get_SizeValue](./get_sizevalue/)() | Returns the size value of chart data point. Used with Treemap and Sunburst charts. Read-only [IDoubleChartValue](../idoublechartvalue/). |
-| virtual [System::SharedPtr](../../system/sharedptr/)\<[IDoubleChartValue](../idoublechartvalue/)\> [get_Value](./get_value/)() | Returns the value of chart data point. Read-only [IDoubleChartValue](../idoublechartvalue/). |
-| virtual [System::SharedPtr](../../system/sharedptr/)\<[IStringOrDoubleChartValue](../istringordoublechartvalue/)\> [get_XValue](./get_xvalue/)() | Returns the x value of chart data point. Read-only [IStringOrDoubleChartValue](../istringordoublechartvalue/). |
-| virtual [System::SharedPtr](../../system/sharedptr/)\<[IDoubleChartValue](../idoublechartvalue/)\> [get_YValue](./get_yvalue/)() | Returns the y value of chart data point. Read-only [IDoubleChartValue](../idoublechartvalue/). |
+| virtual [System::SharedPtr](../../system/sharedptr/)\<[IDoubleChartValue](../idoublechartvalue/)\> [get_SizeValue](./get_sizevalue/)() | Gets the size value of a chart data point. Used with Treemap and Sunburst charts. Read-only [IDoubleChartValue](../idoublechartvalue/). |
+| virtual [System::SharedPtr](../../system/sharedptr/)\<[IDoubleChartValue](../idoublechartvalue/)\> [get_Value](./get_value/)() | Gets the value of a chart data point. Read-only [IDoubleChartValue](../idoublechartvalue/). |
+| virtual [System::SharedPtr](../../system/sharedptr/)\<[IStringOrDoubleChartValue](../istringordoublechartvalue/)\> [get_XValue](./get_xvalue/)() | Gets the x value of a chart data point. Read-only [IStringOrDoubleChartValue](../istringordoublechartvalue/). |
+| virtual [System::SharedPtr](../../system/sharedptr/)\<[IDoubleChartValue](../idoublechartvalue/)\> [get_YValue](./get_yvalue/)() | Gets the y value of a chart data point. Read-only [IDoubleChartValue](../idoublechartvalue/). |
 | virtual [System::Drawing::Color](../../system.drawing/color/) [GetAutomaticDataPointColor](./getautomaticdatapointcolor/)() | Returns an automatic color of data point based on series index, data point index, ParentSeriesGroup.IsColorVaried propery and chart style. This color is used by default if FillType equals NotDefined. |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |

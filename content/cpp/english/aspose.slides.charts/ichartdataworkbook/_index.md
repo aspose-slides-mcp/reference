@@ -3,7 +3,7 @@ title: IChartDataWorkbook
 second_title: Aspose.Slides for C++ API Reference
 description: Provides access to embedded Excel workbook
 type: docs
-weight: 729
+weight: 755
 url: /aspose.slides.charts/ichartdataworkbook/
 ---
 ## IChartDataWorkbook class

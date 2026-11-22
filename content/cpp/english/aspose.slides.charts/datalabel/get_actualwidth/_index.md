@@ -3,7 +3,7 @@ title: get_ActualWidth()
 second_title: Aspose.Slides for C++ API Reference
 description: "Specifies actual width of the chart element. Call method IChart::ValidateChartLayout before to get actual values. Read float."
 type: docs
-weight: 248
+weight: 274
 url: /aspose.slides.charts/datalabel/get_actualwidth/
 ---
 ## DataLabel::get_ActualWidth() method

@@ -3,7 +3,7 @@ title: IChartWall
 second_title: Aspose.Slides for C++ API Reference
 description: Represents walls on 3d charts.
 type: docs
-weight: 924
+weight: 950
 url: /aspose.slides.charts/ichartwall/
 ---
 ## IChartWall class

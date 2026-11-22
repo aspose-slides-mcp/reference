@@ -3,7 +3,7 @@ title: ChartDataWorksheet
 second_title: Aspose.Slides for C++ API Reference
 description: Represents worksheet associated with IChartDataCell
 type: docs
-weight: 209
+weight: 222
 url: /aspose.slides.charts/chartdataworksheet/
 ---
 ## ChartDataWorksheet class

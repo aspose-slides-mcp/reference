@@ -3,7 +3,7 @@ title: IChartTitle
 second_title: Aspose.Slides for C++ API Reference
 description: Represents chart title properties.
 type: docs
-weight: 911
+weight: 937
 url: /aspose.slides.charts/icharttitle/
 ---
 ## IChartTitle class

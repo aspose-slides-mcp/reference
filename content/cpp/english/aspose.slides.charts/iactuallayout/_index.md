@@ -3,7 +3,7 @@ title: IActualLayout
 second_title: Aspose.Slides for C++ API Reference
 description: Specifies actual position of a chart element.
 type: docs
-weight: 508
+weight: 521
 url: /aspose.slides.charts/iactuallayout/
 ---
 ## IActualLayout class

@@ -3,7 +3,7 @@ title: LegendEntryCollection
 second_title: Aspose.Slides for C++ API Reference
 description: Represents legends collection.
 type: docs
-weight: 1275
+weight: 1301
 url: /aspose.slides.charts/legendentrycollection/
 ---
 ## LegendEntryCollection class

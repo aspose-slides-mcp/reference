@@ -3,7 +3,7 @@ title: GetFontEmbeddingLevel()
 second_title: Aspose.Slides for C++ API Reference
 description: Determines the embedding level of a font from the given byte array and font name.
 type: docs
-weight: 144
+weight: 170
 url: /aspose.slides/fontsmanager/getfontembeddinglevel/
 ---
 ## FontsManager::GetFontEmbeddingLevel(System::ArrayPtr\<uint8_t\>, System::String) method

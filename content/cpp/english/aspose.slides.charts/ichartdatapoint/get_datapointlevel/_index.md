@@ -3,7 +3,7 @@ title: get_DataPointLevel()
 second_title: Aspose.Slides for C++ API Reference
 description: Returns a data point level at the specified index. Applied for Treeamp and Sunburst series. Data point levels indexing is zero-based.
 type: docs
-weight: 313
+weight: 365
 url: /aspose.slides.charts/ichartdatapoint/get_datapointlevel/
 ---
 ## IChartDataPoint::get_DataPointLevel(int32_t) method

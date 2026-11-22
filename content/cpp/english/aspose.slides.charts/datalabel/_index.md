@@ -3,7 +3,7 @@ title: DataLabel
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a series labels.
 type: docs
-weight: 365
+weight: 378
 url: /aspose.slides.charts/datalabel/
 ---
 ## DataLabel class
@@ -37,6 +37,7 @@ class DataLabel : public Aspose::Slides::Charts::IDataLabel,
 | [System::SharedPtr](../../system/sharedptr/)\<[IDataLabelFormat](../idatalabelformat/)\> [get_DataLabelFormat](./get_datalabelformat/)() override | Returns data label format. Read-only [IDataLabelFormat](../idatalabelformat/). |
 | **float** [get_Height](./get_height/)() override | Returns the height of a title as a fraction of the height of the chart. Read **float**. |
 | **bool** [get_IsVisible](./get_isvisible/)() override | False means that data label is not visible (and so all Show\*-flags (ShowValue, ...) are false). Read-only **bool**. |
+| [ShapeType](../../aspose.slides/shapetype/) [get_LabelShapeType](./get_labelshapetype/)() override | Gets the shape type of the data label. Returns [ShapeType::NotDefined](../../aspose.slides/shapetype/) if no shape is defined. |
 | **float** [get_Right](./get_right/)() override | Right. Read-only **float**. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IChartTextFormat](../icharttextformat/)\> [get_TextFormat](./get_textformat/)() override | Returns text format. Read-only [IChartTextFormat](../icharttextformat/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[ITextFrame](../../aspose.slides/itextframe/)\> [get_TextFrameForOverriding](./get_textframeforoverriding/)() override | Can contain a rich formatted text. If this property is not null then this formatted text value overrides auto-generated text of data label. Auto-generated text of data label means text that is managed by ShowSeriesName, ShowValue, ... properties and is formatted with the TextFormatManager.TextFormat property. Read-only [ITextFrame](../../aspose.slides/itextframe/). |
@@ -62,6 +63,7 @@ class DataLabel : public Aspose::Slides::Charts::IDataLabel,
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, [String](../../system/string/) const&) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of strings. |
 | int [RemovedSharedRefs](../../system/object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |
 | void [set_Height](./set_height/)(**float**) override | Sets the height of a title as a fraction of the height of the chart. Write **float**. |
+| void [set_LabelShapeType](./set_labelshapetype/)([ShapeType](../../aspose.slides/shapetype/)) override | Sets the shape type of the data label. Returns [ShapeType::NotDefined](../../aspose.slides/shapetype/) if no shape is defined. |
 | void [set_ValueFromCell](./set_valuefromcell/)([System::SharedPtr](../../system/sharedptr/)\<[IChartDataCell](../ichartdatacell/)\>) override | Sets workbook data cell. Applied if IDataLabelFormat::get(set)_ShowLabelValueFromCell property equals true. |
 | void [set_Width](./set_width/)(**float**) override | Sets the width of a title as a fraction of the width of the chart. Write **float**. |
 | void [set_X](./set_x/)(**float**) override | Sets the x coordinate of a title as a fraction of the width of the chart. Write **float**. |

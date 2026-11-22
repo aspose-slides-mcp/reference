@@ -3,7 +3,7 @@ title: ChartSeries
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a chart series.
 type: docs
-weight: 274
+weight: 287
 url: /aspose.slides.charts/chartseries/
 ---
 ## ChartSeries class

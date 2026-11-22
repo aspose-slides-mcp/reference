@@ -3,7 +3,7 @@ title: "System::Linq"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Linq namespace"
 type: docs
-weight: 612
+weight: 638
 url: /system.linq/
 ---
 

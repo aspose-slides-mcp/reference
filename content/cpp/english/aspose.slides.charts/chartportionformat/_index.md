@@ -3,7 +3,7 @@ title: ChartPortionFormat
 second_title: Aspose.Slides for C++ API Reference
 description: This class contains the chart portion formatting properties used in charts. Unlike IPortionFormatEffectiveData, all properties of this class are writeable.
 type: docs
-weight: 261
+weight: 274
 url: /aspose.slides.charts/chartportionformat/
 ---
 ## ChartPortionFormat class

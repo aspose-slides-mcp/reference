@@ -3,7 +3,7 @@ title: IChartParagraphFormat
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a paragraph formatting properties of a chart.
 type: docs
-weight: 781
+weight: 807
 url: /aspose.slides.charts/ichartparagraphformat/
 ---
 ## IChartParagraphFormat class

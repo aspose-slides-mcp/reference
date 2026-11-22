@@ -3,7 +3,7 @@ title: IChartData
 second_title: Aspose.Slides for C++ API Reference
 description: Represents data used for a chart plotting.
 type: docs
-weight: 651
+weight: 677
 url: /aspose.slides.charts/ichartdata/
 ---
 ## IChartData class
@@ -55,6 +55,7 @@ class IChartData : public virtual System::Object
 | static std::enable_if\<\![IsSmartPtr](../../system/issmartptr/)\<T\>::value, **bool**\>::type [ReferenceEquals](../../system/object/referenceequals/)(T const&, std::nullptr_t) | Reference-compares value type object with nullptr. |
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, std::nullptr_t) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of string and nullptr. |
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, [String](../../system/string/) const&) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of strings. |
+| virtual void [RefreshData](./refreshdata/)() | Refreshes the chart data by reloading it from the source workbook. |
 | int [RemovedSharedRefs](../../system/object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |
 | virtual void [set_UseSecondaryCategories](./set_usesecondarycategories/)(**bool**) | If set to false then [IChartData::get_SecondaryCategories](./get_secondarycategories/) returns null and data in [IChartData::get_Categories](./get_categories/) is used both for primary and secondary series. If set to true then data in [IChartData::get_SecondaryCategories](./get_secondarycategories/) is used for secondary series and data in [IChartData::get_Categories](./get_categories/) is used for primary series. Write **bool**. |
 | virtual void [SetExternalWorkbook](./setexternalworkbook/)([System::String](../../system/string/)) | Sets external workbook as a data source for the chart. [Chart](../chart/) data will be updated from the target workbook. |

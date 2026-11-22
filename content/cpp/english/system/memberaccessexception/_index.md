@@ -3,7 +3,7 @@ title: MemberAccessException
 second_title: Aspose.Slides for C++ API Reference
 description: MemberAccessException typedef
 type: docs
-weight: 4096
+weight: 4200
 url: /system/memberaccessexception/
 ---
 ## MemberAccessException typedef

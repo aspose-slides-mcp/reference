@@ -3,7 +3,7 @@ title: "System::MemoryExtensions::Details"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::MemoryExtensions::Details namespace"
 type: docs
-weight: 651
+weight: 677
 url: /system.memoryextensions.details/
 ---
 

@@ -3,7 +3,7 @@ title: StringChartValue
 second_title: Aspose.Slides for C++ API Reference
 description: "Represent string value which can be stored in pptx presentation document in two ways: 1) in cell/cells of workbook related to chart; 2) as literal value."
 type: docs
-weight: 1340
+weight: 1366
 url: /aspose.slides.charts/stringchartvalue/
 ---
 ## StringChartValue class

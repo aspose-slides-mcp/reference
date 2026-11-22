@@ -3,7 +3,7 @@ title: "System::Net::NetworkInformation"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Net::NetworkInformation namespace"
 type: docs
-weight: 716
+weight: 742
 url: /system.net.networkinformation/
 ---
 

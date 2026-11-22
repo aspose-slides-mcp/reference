@@ -3,7 +3,7 @@ title: get_RelatedLegendEntry()
 second_title: Aspose.Slides for C++ API Reference
 description: "Properties of corresponding legend entry in case of chart type from this list: ChartType::BarOfPie, ChartType::ExplodedPie, ChartType::ExplodedPie3D, ChartType::Pie, ChartType::Pie3D, ChartType::PieOfPie. Read-only ILegendEntryProperties."
 type: docs
-weight: 196
+weight: 248
 url: /aspose.slides.charts/ichartdatapoint/get_relatedlegendentry/
 ---
 ## IChartDataPoint::get_RelatedLegendEntry() method

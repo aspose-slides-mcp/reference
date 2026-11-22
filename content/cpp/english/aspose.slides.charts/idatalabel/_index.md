@@ -3,7 +3,7 @@ title: IDataLabel
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a series labels.
 type: docs
-weight: 937
+weight: 963
 url: /aspose.slides.charts/idatalabel/
 ---
 ## IDataLabel class
@@ -37,6 +37,7 @@ class IDataLabel : public Aspose::Slides::Charts::ILayoutable,
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IDataLabelFormat](../idatalabelformat/)\> [get_DataLabelFormat](./get_datalabelformat/)() | Returns format of the data label. Read-only [IDataLabelFormat](../idatalabelformat/). |
 | virtual **float** [get_Height](../ilayoutable/get_height/)() | Specifies the height of the chart element as a fraction of the height of the chart. Read **float**. |
 | virtual **bool** [get_IsVisible](./get_isvisible/)() | False means that data label is not visible (and so all Show\*-flags (ShowValue, ...) are false). Read-only **bool**. |
+| virtual [ShapeType](../../aspose.slides/shapetype/) [get_LabelShapeType](./get_labelshapetype/)() | Gets the shape type of the data label. Returns [ShapeType::NotDefined](../../aspose.slides/shapetype/) if no shape is defined. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IPresentation](../../aspose.slides/ipresentation/)\> [get_Presentation](../../aspose.slides/ipresentationcomponent/get_presentation/)() | Returns the presentation. Read-only [IPresentation](../../aspose.slides/ipresentation/). |
 | virtual **float** [get_Right](../ilayoutable/get_right/)() | Gets the right of the chart element as a fraction of the width of the chart. Read-only **float**. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IBaseSlide](../../aspose.slides/ibaseslide/)\> [get_Slide](../../aspose.slides/islidecomponent/get_slide/)() | Returns the base slide. Read-only [IBaseSlide](../../aspose.slides/ibaseslide/). |
@@ -64,6 +65,7 @@ class IDataLabel : public Aspose::Slides::Charts::ILayoutable,
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, [String](../../system/string/) const&) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of strings. |
 | int [RemovedSharedRefs](../../system/object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |
 | virtual void [set_Height](../ilayoutable/set_height/)(**float**) | Specifies the height of the chart element as a fraction of the height of the chart. Write **float**. |
+| virtual void [set_LabelShapeType](./set_labelshapetype/)([ShapeType](../../aspose.slides/shapetype/)) | Sets the shape type of the data label. Returns [ShapeType::NotDefined](../../aspose.slides/shapetype/) if no shape is defined. |
 | virtual void [set_ValueFromCell](./set_valuefromcell/)([System::SharedPtr](../../system/sharedptr/)\<[IChartDataCell](../ichartdatacell/)\>) | Sets workbook data cell. Applied if IDataLabelFormat::get(set)_ShowLabelValueFromCell property equals true. |
 | virtual void [set_Width](../ilayoutable/set_width/)(**float**) | Specifies the width of the chart element as a fraction of the width of the chart. Write **float**. |
 | virtual void [set_X](../ilayoutable/set_x/)(**float**) | Specifies the x location (left) of the chart element as a fraction of the width of the chart. Write **float**. |

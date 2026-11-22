@@ -3,7 +3,7 @@ title: get_SeriesGroup()
 second_title: Aspose.Slides for C++ API Reference
 description: "IChartData::get_SeriesGroup() method"
 type: docs
-weight: 222
+weight: 235
 url: /aspose.slides.charts/ichartdata/get_seriesgroup/
 ---
 ## IChartData::get_SeriesGroup(System::SharedPtr\<IChartSeries\>) method

@@ -3,7 +3,7 @@ title: Format
 second_title: Aspose.Slides for C++ API Reference
 description: Represents chart format properties.
 type: docs
-weight: 495
+weight: 508
 url: /aspose.slides.charts/format/
 ---
 ## Format class

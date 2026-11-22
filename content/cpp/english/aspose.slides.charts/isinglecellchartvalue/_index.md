@@ -3,7 +3,7 @@ title: ISingleCellChartValue
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a chart data cell.
 type: docs
-weight: 1184
+weight: 1210
 url: /aspose.slides.charts/isinglecellchartvalue/
 ---
 ## ISingleCellChartValue class

@@ -3,7 +3,7 @@ title: get_Format()
 second_title: Aspose.Slides for C++ API Reference
 description: Represents the formatting properties. Read IFormat.
 type: docs
-weight: 157
+weight: 209
 url: /aspose.slides.charts/ichartdatapoint/get_format/
 ---
 ## IChartDataPoint::get_Format() method

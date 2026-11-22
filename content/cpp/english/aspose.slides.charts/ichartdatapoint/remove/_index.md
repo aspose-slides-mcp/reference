@@ -3,7 +3,7 @@ title: Remove()
 second_title: Aspose.Slides for C++ API Reference
 description: Removes DataPoint from chart series.
 type: docs
-weight: 287
+weight: 339
 url: /aspose.slides.charts/ichartdatapoint/remove/
 ---
 ## IChartDataPoint::Remove() method

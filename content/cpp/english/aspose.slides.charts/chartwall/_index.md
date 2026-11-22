@@ -3,7 +3,7 @@ title: ChartWall
 second_title: Aspose.Slides for C++ API Reference
 description: Represents walls on 3d charts.
 type: docs
-weight: 352
+weight: 365
 url: /aspose.slides.charts/chartwall/
 ---
 ## ChartWall class

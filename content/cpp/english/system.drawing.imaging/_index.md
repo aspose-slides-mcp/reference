@@ -3,7 +3,7 @@ title: "System::Drawing::Imaging"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Drawing::Imaging namespace"
 type: docs
-weight: 521
+weight: 547
 url: /system.drawing.imaging/
 ---
 

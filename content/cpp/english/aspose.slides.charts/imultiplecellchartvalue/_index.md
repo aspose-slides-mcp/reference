@@ -3,7 +3,7 @@ title: IMultipleCellChartValue
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a collection of a chart cells.
 type: docs
-weight: 1132
+weight: 1158
 url: /aspose.slides.charts/imultiplecellchartvalue/
 ---
 ## IMultipleCellChartValue class

@@ -3,7 +3,7 @@ title: Trendline
 second_title: Aspose.Slides for C++ API Reference
 description: Class represents trend line of chart series
 type: docs
-weight: 1366
+weight: 1392
 url: /aspose.slides.charts/trendline/
 ---
 ## Trendline class

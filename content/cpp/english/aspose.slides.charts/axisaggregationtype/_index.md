@@ -3,7 +3,7 @@ title: AxisAggregationType
 second_title: Aspose.Slides for C++ API Reference
 description: Represents aggregation type of category axis. Used with Histogram or HistogramPareto series only.
 type: docs
-weight: 1405
+weight: 1431
 url: /aspose.slides.charts/axisaggregationtype/
 ---
 ## AxisAggregationType enum

@@ -3,7 +3,7 @@ title: IChartPortionFormat
 second_title: Aspose.Slides for C++ API Reference
 description: Represents the chart portion formatting properties used in charts.
 type: docs
-weight: 807
+weight: 833
 url: /aspose.slides.charts/ichartportionformat/
 ---
 ## IChartPortionFormat class

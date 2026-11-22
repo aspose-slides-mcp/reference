@@ -3,7 +3,7 @@ title: IChart
 second_title: Aspose.Slides for C++ API Reference
 description: Represents an graphic chart on a slide.
 type: docs
-weight: 573
+weight: 599
 url: /aspose.slides.charts/ichart/
 ---
 ## IChart class

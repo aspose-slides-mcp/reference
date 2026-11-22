@@ -3,7 +3,7 @@ title: IndexOutOfRangeException
 second_title: Aspose.Slides for C++ API Reference
 description: IndexOutOfRangeException typedef
 type: docs
-weight: 4031
+weight: 4135
 url: /system/indexoutofrangeexception/
 ---
 ## IndexOutOfRangeException typedef

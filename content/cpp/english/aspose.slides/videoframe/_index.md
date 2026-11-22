@@ -76,6 +76,7 @@ class VideoFrame : public Aspose::Slides::PictureFrame,
 | **float** [get_TrimFromStart](./get_trimfromstart/)() override | Trim start \[ms\] |
 | **uint32_t** [get_UniqueId](../shape/get_uniqueid/)() override | Returns an internal, presentation-scoped identifier intended for use by add-ins or other code. Because this value can be reassigned by the user or programmatically, it must not be treated as a persistent unique key. Read-only **uint32_t**. See also [Shape::get_OfficeInteropShapeId](../shape/get_officeinteropshapeid/). |
 | [AudioVolumeMode](../audiovolumemode/) [get_Volume](./get_volume/)() override | Returns the audio volume. Read [AudioVolumeMode](../audiovolumemode/). |
+| **float** [get_VolumeValue](./get_volumevalue/)() override | Returns the exact video volume as a percentage. The value is expressed as a percentage from 0 to 100. Use this property to read or set volume values that are more precise than the predefined levels available through the [Volume](../) property. Read **float**. |
 | **float** [get_Width](../shape/get_width/)() override | Gets the width of the shape, measured in points. Read **float**. |
 | **float** [get_X](../shape/get_x/)() override | Gets the x-coordinate of the shape's upper-left corner, measured in points. Read **float**. |
 | **float** [get_Y](../shape/get_y/)() override | Gets the y-coordinate of the shape's upper-left corner, measured in points. Read **float**. |
@@ -126,6 +127,7 @@ class VideoFrame : public Aspose::Slides::PictureFrame,
 | void [set_TrimFromEnd](./set_trimfromend/)(**float**) override | Trim end \[ms\] |
 | void [set_TrimFromStart](./set_trimfromstart/)(**float**) override | Trim start \[ms\] |
 | void [set_Volume](./set_volume/)([AudioVolumeMode](../audiovolumemode/)) override | Sets the audio volume. Write [AudioVolumeMode](../audiovolumemode/). |
+| void [set_VolumeValue](./set_volumevalue/)(**float**) override | Sets the exact video volume as a percentage. The value is expressed as a percentage from 0 to 100. Use this property to read or set volume values that are more precise than the predefined levels available through the [Volume](../) property. Write **float**. |
 | void [set_Width](../shape/set_width/)(**float**) override | Sets the width of the shape, measured in points. Write **float**. |
 | void [set_X](../shape/set_x/)(**float**) override | Sets the x-coordinate of the shape's upper-left corner, measured in points. Write **float**. |
 | void [set_Y](../shape/set_y/)(**float**) override | Sets the y-coordinate of the shape's upper-left corner, measured in points. Write **float**. |

@@ -3,7 +3,7 @@ title: ILegend
 second_title: Aspose.Slides for C++ API Reference
 description: Represents chart's legend properties.
 type: docs
-weight: 1080
+weight: 1106
 url: /aspose.slides.charts/ilegend/
 ---
 ## ILegend class

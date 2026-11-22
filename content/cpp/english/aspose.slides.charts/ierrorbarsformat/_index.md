@@ -3,7 +3,7 @@ title: IErrorBarsFormat
 second_title: Aspose.Slides for C++ API Reference
 description: "Represents error bars of chart series. ErrorBars custom values are in IChartDataPointCollection (in IChartDataPoint::get_ErrorBarsCustomValues() property)."
 type: docs
-weight: 1028
+weight: 1054
 url: /aspose.slides.charts/ierrorbarsformat/
 ---
 ## IErrorBarsFormat class

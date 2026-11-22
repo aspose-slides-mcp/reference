@@ -3,7 +3,7 @@ title: DataLabelFormat
 second_title: Aspose.Slides for C++ API Reference
 description: Represents formatting options for DataLabel.
 type: docs
-weight: 391
+weight: 404
 url: /aspose.slides.charts/datalabelformat/
 ---
 ## DataLabelFormat class

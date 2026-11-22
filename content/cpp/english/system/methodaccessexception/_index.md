@@ -3,7 +3,7 @@ title: MethodAccessException
 second_title: Aspose.Slides for C++ API Reference
 description: MethodAccessException typedef
 type: docs
-weight: 4109
+weight: 4213
 url: /system/methodaccessexception/
 ---
 ## MethodAccessException typedef

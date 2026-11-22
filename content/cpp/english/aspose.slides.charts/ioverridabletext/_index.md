@@ -3,7 +3,7 @@ title: IOverridableText
 second_title: Aspose.Slides for C++ API Reference
 description: Represents overridable text for a chart.
 type: docs
-weight: 1145
+weight: 1171
 url: /aspose.slides.charts/ioverridabletext/
 ---
 ## IOverridableText class

@@ -3,7 +3,7 @@ title: ChartCategory
 second_title: Aspose.Slides for C++ API Reference
 description: Represents chart categories.
 type: docs
-weight: 66
+weight: 79
 url: /aspose.slides.charts/chartcategory/
 ---
 ## ChartCategory class
@@ -28,6 +28,7 @@ class ChartCategory : public Aspose::Slides::Charts::IChartCategory,
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IChartDataCell](../ichartdatacell/)\> [get_AsCell](./get_ascell/)() override | Returns [IChartDataCell](../ichartdatacell/) object. If category is multi-level then used [IChartDataCell](../ichartdatacell/) object for level "0". Read [IChartDataCell](../ichartdatacell/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[System::Object](../../system/object/)\> [get_AsLiteral](./get_asliteral/)() override | Returns AsLiteral object. Read [System::Object](../../system/object/). |
+| [System::SharedPtr](../../system/sharedptr/)\<[ICachedChartValue](../icachedchartvalue/)\> [get_CachedValue](./get_cachedvalue/)() override | Gets the cached value of a chart category. Read-only [ICachedChartValue](../icachedchartvalue/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[IChartDataCell](../ichartdatacell/)\> [get_GroupingLevel](./get_groupinglevel/)(**int32_t**) override | Returns a chart category grouping level at the specified index. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IChartCategoryLevelsManager](../ichartcategorylevelsmanager/)\> [get_GroupingLevels](./get_groupinglevels/)() override | Managed container of the values of the chart category grouping levels. Multi-level category contain more then one grouping level. Grouping levels indexing is zero-based. Read-only [IChartCategoryLevelsManager](../ichartcategorylevelsmanager/). |
 | **bool** [get_UseCell](./get_usecell/)() override | If true then AsCell property is actual. In other words, worksheet is used for storing category (this case supports a multi-level category). If false then AsLiteral property is actual. In other words, worksheet is NOT used for storing category (and this case doesn't support a multi-level categories). Read-only **bool**. |

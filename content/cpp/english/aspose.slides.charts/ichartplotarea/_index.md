@@ -3,7 +3,7 @@ title: IChartPlotArea
 second_title: Aspose.Slides for C++ API Reference
 description: Represents chart title properties.
 type: docs
-weight: 794
+weight: 820
 url: /aspose.slides.charts/ichartplotarea/
 ---
 ## IChartPlotArea class

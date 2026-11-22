@@ -3,7 +3,7 @@ title: ChartDataWorkbook
 second_title: Aspose.Slides for C++ API Reference
 description: Provides access to embedded Excel workbook
 type: docs
-weight: 196
+weight: 209
 url: /aspose.slides.charts/chartdataworkbook/
 ---
 ## ChartDataWorkbook class

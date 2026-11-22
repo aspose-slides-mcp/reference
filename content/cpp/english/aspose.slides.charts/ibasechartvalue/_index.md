@@ -3,7 +3,7 @@ title: IBaseChartValue
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a value of a chart.
 type: docs
-weight: 560
+weight: 573
 url: /aspose.slides.charts/ibasechartvalue/
 ---
 ## IBaseChartValue class

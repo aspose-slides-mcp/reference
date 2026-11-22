@@ -3,7 +3,7 @@ title: GetSubstitutions()
 second_title: Aspose.Slides for C++ API Reference
 description: Gets the information about fonts that will be replaced on the presentation's rendering.
 type: docs
-weight: 66
+weight: 92
 url: /aspose.slides/fontsmanager/getsubstitutions/
 ---
 ## FontsManager::GetSubstitutions() method

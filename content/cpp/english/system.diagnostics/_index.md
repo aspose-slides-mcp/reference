@@ -3,7 +3,7 @@ title: "System::Diagnostics"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Diagnostics namespace"
 type: docs
-weight: 482
+weight: 508
 url: /system.diagnostics/
 ---
 

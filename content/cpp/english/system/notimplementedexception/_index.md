@@ -3,7 +3,7 @@ title: NotImplementedException
 second_title: Aspose.Slides for C++ API Reference
 description: NotImplementedException typedef
 type: docs
-weight: 3875
+weight: 3979
 url: /system/notimplementedexception/
 ---
 ## NotImplementedException typedef

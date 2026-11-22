@@ -3,7 +3,7 @@ title: set_Format()
 second_title: Aspose.Slides for C++ API Reference
 description: Represents the formatting properties. Write IFormat.
 type: docs
-weight: 170
+weight: 222
 url: /aspose.slides.charts/ichartdatapoint/set_format/
 ---
 ## IChartDataPoint::set_Format(System::SharedPtr\<IFormat\>) method

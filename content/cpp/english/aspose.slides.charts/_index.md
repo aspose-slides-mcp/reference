@@ -17,6 +17,7 @@ url: /aspose.slides.charts/
 | [Axis](./axis/) | Encapsulates the object that represents a chart's axis. |
 | [AxisFormat](./axisformat/) | Represents chart format properties. |
 | [BaseChartValue](./basechartvalue/) | Represents a value of a chart. |
+| [CachedChartValue](./cachedchartvalue/) | Represents a cached chart value (e.g., X, Y, bubble size, or the main value). |
 | [Chart](./chart/) | Represents an graphic chart on a slide. |
 | [ChartCategory](./chartcategory/) | Represents chart categories. |
 | [ChartCategoryCollection](./chartcategorycollection/) | Represents collection of [ChartCategory](./chartcategory/) |
@@ -57,6 +58,7 @@ url: /aspose.slides.charts/
 | [IAxis](./iaxis/) | Encapsulates the object that represents a chart's axis. |
 | [IAxisFormat](./iaxisformat/) | Represents chart format properties. |
 | [IBaseChartValue](./ibasechartvalue/) | Represents a value of a chart. |
+| [ICachedChartValue](./icachedchartvalue/) | Represents a cached chart value (e.g., X, Y, bubble size, or the main value). |
 | [IChart](./ichart/) | Represents an graphic chart on a slide. |
 | [IChartCategory](./ichartcategory/) | Represents chart categories. |
 | [IChartCategoryCollection](./ichartcategorycollection/) | Represents collection of [IChartCategory](./ichartcategory/) |

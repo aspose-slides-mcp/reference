@@ -3,7 +3,7 @@ title: AddEmbeddedFont()
 second_title: Aspose.Slides for C++ API Reference
 description: Adds the embedded font
 type: docs
-weight: 105
+weight: 131
 url: /aspose.slides/fontsmanager/addembeddedfont/
 ---
 ## FontsManager::AddEmbeddedFont(System::SharedPtr\<Aspose::Slides::IFontData\>, Aspose::Slides::Export::EmbedFontCharacters) method

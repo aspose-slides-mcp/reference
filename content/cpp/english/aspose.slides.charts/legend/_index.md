@@ -3,7 +3,7 @@ title: Legend
 second_title: Aspose.Slides for C++ API Reference
 description: Represents chart's legend properties.
 type: docs
-weight: 1262
+weight: 1288
 url: /aspose.slides.charts/legend/
 ---
 ## Legend class

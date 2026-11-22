@@ -3,7 +3,7 @@ title: MarkerStyleType
 second_title: Aspose.Slides for C++ API Reference
 description: Determines form of marker on chart's data point.
 type: docs
-weight: 1626
+weight: 1652
 url: /aspose.slides.charts/markerstyletype/
 ---
 ## MarkerStyleType enum

@@ -3,7 +3,7 @@ title: "System::Drawing::Printing"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Drawing::Printing namespace"
 type: docs
-weight: 534
+weight: 560
 url: /system.drawing.printing/
 ---
 

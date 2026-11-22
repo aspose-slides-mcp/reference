@@ -3,7 +3,7 @@ title: IChartTextBlockFormat
 second_title: Aspose.Slides for C++ API Reference
 description: Represents formatting properties for chart text elements.
 type: docs
-weight: 885
+weight: 911
 url: /aspose.slides.charts/icharttextblockformat/
 ---
 ## IChartTextBlockFormat class

@@ -3,7 +3,7 @@ title: ChartDataPoint
 second_title: Aspose.Slides for C++ API Reference
 description: Represents series data point.
 type: docs
-weight: 144
+weight: 157
 url: /aspose.slides.charts/chartdatapoint/
 ---
 ## ChartDataPoint class
@@ -31,6 +31,10 @@ class ChartDataPoint : public Aspose::Slides::Charts::IChartDataPoint,
 | **float** [get_ActualX](./get_actualx/)() override | Specifies actual x location (left) of the chart element relative to the left top corner of the chart. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
 | **float** [get_ActualY](./get_actualy/)() override | Specifies actual top of the chart element relative to the left top corner of the chart. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IDoubleChartValue](../idoublechartvalue/)\> [get_BubbleSize](./get_bubblesize/)() override | BubbleSize. Read-only [IDoubleChartValue](../idoublechartvalue/). |
+| [System::SharedPtr](../../system/sharedptr/)\<[ICachedChartValue](../icachedchartvalue/)\> [get_CachedBubbleSize](./get_cachedbubblesize/)() override | Gets the cached bubble size of a chart data point. Read-only [ICachedChartValue](../icachedchartvalue/). |
+| [System::SharedPtr](../../system/sharedptr/)\<[ICachedChartValue](../icachedchartvalue/)\> [get_CachedValue](./get_cachedvalue/)() override | Gets the cached value of a chart data point. Read-only [ICachedChartValue](../icachedchartvalue/). |
+| [System::SharedPtr](../../system/sharedptr/)\<[ICachedChartValue](../icachedchartvalue/)\> [get_CachedXValue](./get_cachedxvalue/)() override | Gets the cached X value of a chart data point. Read-only [ICachedChartValue](../icachedchartvalue/). |
+| [System::SharedPtr](../../system/sharedptr/)\<[ICachedChartValue](../icachedchartvalue/)\> [get_CachedYValue](./get_cachedyvalue/)() override | Gets the cached Y value of a chart data point. Read-only [ICachedChartValue](../icachedchartvalue/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[IDoubleChartValue](../idoublechartvalue/)\> [get_ColorValue](./get_colorvalue/)() override | Returns the color value of chart data point. Used with Map charts. Read-only [IDoubleChartValue](../idoublechartvalue/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[IChartDataPointLevel](../ichartdatapointlevel/)\> [get_DataPointLevel](./get_datapointlevel/)(**int32_t**) override | Returns a data point level at the specified index. Applied for Treeamp and Sunburst series. Data point levels indexing is zero-based. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IChartDataPointLevelsManager](../ichartdatapointlevelsmanager/)\> [get_DataPointLevels](./get_datapointlevels/)() override | Returns container of data point levels. Applied for Treeamp and Sunburst series. Data point levels indexing is zero-based. |

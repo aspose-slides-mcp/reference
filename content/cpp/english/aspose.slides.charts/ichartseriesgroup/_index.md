@@ -3,7 +3,7 @@ title: IChartSeriesGroup
 second_title: Aspose.Slides for C++ API Reference
 description: Represents group of series.
 type: docs
-weight: 846
+weight: 872
 url: /aspose.slides.charts/ichartseriesgroup/
 ---
 ## IChartSeriesGroup class
@@ -31,8 +31,8 @@ class IChartSeriesGroup : public Aspose::Slides::Charts::IChartComponent
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartSeries](../ichartseries/)\> [get_ChartSeries](./get_chartseries/)(**int32_t**) | Returns the chart series in the group at the specified index. |
 | virtual **uint8_t** [get_DoughnutHoleSize](./get_doughnutholesize/)() | Specifies the size of the hole in a doughnut chart (can be between 10 and 90 percents of the size of the plot area.). Read **uint8_t**. |
 | virtual **uint16_t** [get_FirstSliceAngle](./get_firstsliceangle/)() | Gets the angle of the first pie or doughnut chart slice, in degrees (clockwise from up, from 0 to 360 degrees). Read **uint16_t**. |
-| virtual **uint16_t** [get_GapDepth](./get_gapdepth/)() | Returns the distance, as a percentage of the marker width, between the data series in a 3D chart. Read **uint16_t**. |
-| virtual **uint16_t** [get_GapWidth](./get_gapwidth/)() | Specifies the space between bar or column clusters, as a percentage of the bar or column width. Read **uint16_t**. |
+| virtual **uint16_t** [get_GapDepth](./get_gapdepth/)() | Gets the distance between data series in a 3D chart, as a percentage of the marker width. The value must be between 0 and 500. Read **uint16_t**. |
+| virtual **uint16_t** [get_GapWidth](./get_gapwidth/)() | Gets the space between bar or column clusters, as a percentage of the bar or column width. The value must be between 0 and 500. Read **uint16_t**. |
 | virtual **bool** [get_HasSeriesLines](./get_hasserieslines/)() | True if chart has series lines. Applied to stacked bar and OfPie charts. Read **bool**. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartLinesFormat](../ichartlinesformat/)\> [get_HiLowLinesFormat](./get_hilowlinesformat/)() | Specifies HiLowLines format. HiLowLines applied with HiLowClose, OpenHiLowClose, VolumeHiLowClose and VolumeOpenHiLowClose chart types. |
 | virtual **bool** [get_IsColorVaried](./get_iscolorvaried/)() | Specifies that each data marker in the series has a different color. Read **bool**. |
@@ -68,8 +68,8 @@ class IChartSeriesGroup : public Aspose::Slides::Charts::IChartComponent
 | virtual void [set_BubbleSizeScale](./set_bubblesizescale/)(**int32_t**) | Specifies the scale factor for the bubble chart (can be between 0 and 300 percents of the default size). Write **int32_t**. |
 | virtual void [set_DoughnutHoleSize](./set_doughnutholesize/)(**uint8_t**) | Specifies the size of the hole in a doughnut chart (can be between 10 and 90 percents of the size of the plot area.). Write **uint8_t**. |
 | virtual void [set_FirstSliceAngle](./set_firstsliceangle/)(**uint16_t**) | Sets the angle of the first pie or doughnut chart slice, in degrees (clockwise from up, from 0 to 360 degrees). Write **uint16_t**. |
-| virtual void [set_GapDepth](./set_gapdepth/)(**uint16_t**) | Sets the distance, as a percentage of the marker width, between the data series in a 3D chart. Write **uint16_t**. |
-| virtual void [set_GapWidth](./set_gapwidth/)(**uint16_t**) | Specifies the space between bar or column clusters, as a percentage of the bar or column width. Write **uint16_t**. |
+| virtual void [set_GapDepth](./set_gapdepth/)(**uint16_t**) | Sets the distance between data series in a 3D chart, as a percentage of the marker width. The value must be between 0 and 500. Write **uint16_t**. |
+| virtual void [set_GapWidth](./set_gapwidth/)(**uint16_t**) | Sets the space between bar or column clusters, as a percentage of the bar or column width. The value must be between 0 and 500. Write **uint16_t**. |
 | virtual void [set_HasSeriesLines](./set_hasserieslines/)(**bool**) | True if chart has series lines. Applied to stacked bar and OfPie charts. Write **bool**. |
 | virtual void [set_IsColorVaried](./set_iscolorvaried/)(**bool**) | Specifies that each data marker in the series has a different color. Write **bool**. |
 | virtual void [set_Overlap](./set_overlap/)(**int8_t**) | Specifies how much bars and columns shall overlap on 2-D charts, as a percentage (from -100% to 100%). |

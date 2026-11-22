@@ -74,6 +74,7 @@ class IVideoFrame : public virtual Aspose::Slides::IPictureFrame
 | virtual **float** [get_TrimFromStart](./get_trimfromstart/)() | Trim start \[ms\] |
 | virtual **uint32_t** [get_UniqueId](../ishape/get_uniqueid/)() | Returns an internal, presentation-scoped identifier intended for use by add-ins or other code. Because this value can be reassigned by the user or programmatically, it must not be treated as a persistent unique key. Read-only **uint32_t**. See also [IShape::get_OfficeInteropShapeId](../ishape/get_officeinteropshapeid/). |
 | virtual [AudioVolumeMode](../audiovolumemode/) [get_Volume](./get_volume/)() | Returns the audio volume. Read [AudioVolumeMode](../audiovolumemode/). |
+| virtual **float** [get_VolumeValue](./get_volumevalue/)() | Returns the exact video volume as a percentage. The value is expressed as a percentage from 0 to 100. Use this property to read or set volume values that are more precise than the predefined levels available through the [Volume](../) property. Read **float**. |
 | virtual **float** [get_Width](../ishape/get_width/)() | Gets the width of the shape, measured in points. Read **float**. |
 | virtual **float** [get_X](../ishape/get_x/)() | Gets the x-coordinate of the shape's upper-left corner, measured in points. Read **float**. |
 | virtual **float** [get_Y](../ishape/get_y/)() | Gets the y-coordinate of the shape's upper-left corner, measured in points. Read **float**. |
@@ -123,6 +124,7 @@ class IVideoFrame : public virtual Aspose::Slides::IPictureFrame
 | virtual void [set_TrimFromEnd](./set_trimfromend/)(**float**) | Trim end \[ms\] |
 | virtual void [set_TrimFromStart](./set_trimfromstart/)(**float**) | Trim start \[ms\] |
 | virtual void [set_Volume](./set_volume/)([AudioVolumeMode](../audiovolumemode/)) | Sets the audio volume. Write [AudioVolumeMode](../audiovolumemode/). |
+| virtual void [set_VolumeValue](./set_volumevalue/)(**float**) | Sets the exact video volume as a percentage. The value is expressed as a percentage from 0 to 100. Use this property to read or set volume values that are more precise than the predefined levels available through the [Volume](../) property. Write **float**. |
 | virtual void [set_Width](../ishape/set_width/)(**float**) | Sets the width of the shape, measured in points. Write **float**. |
 | virtual void [set_X](../ishape/set_x/)(**float**) | Sets the x-coordinate of the shape's upper-left corner, measured in points. Write **float**. |
 | virtual void [set_Y](../ishape/set_y/)(**float**) | Sets the y-coordinate of the shape's upper-left corner, measured in points. Write **float**. |
