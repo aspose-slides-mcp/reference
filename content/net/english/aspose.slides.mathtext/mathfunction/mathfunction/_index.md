@@ -15,6 +15,11 @@ Initializes a new instance of the MathFunction class.
 public MathFunction(IMathElement funcName, IMathElement baseArgument)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| funcName | IMathElement | The function name. |
+| baseArgument | IMathElement | The base argument. |
+
 ### Examples
 
 Example:
@@ -40,6 +45,11 @@ Initializes a new instance of the MathFunction class.
 ```csharp
 public MathFunction(string funcName, IMathElement baseArgument)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| funcName | String | The function name. |
+| baseArgument | IMathElement | The base argument. |
 
 ### Examples
 

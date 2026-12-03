@@ -1,7 +1,7 @@
 ---
 title: ReplaceImage
 second_title: Aspose.Sildes for .NET API Reference
-description: Replaces image data. The new images data.When newImageData parameter is null.
+description: Replaces image data.
 type: docs
 weight: 110
 url: /aspose.slides/ppimage/replaceimage/
@@ -9,11 +9,21 @@ url: /aspose.slides/ppimage/replaceimage/
 
 ## ReplaceImage(byte[]) {#replaceimage_2}
 
-Replaces image data. The new image's data.When newImageData parameter is null.
+Replaces image data.
 
 ```csharp
 public void ReplaceImage(byte[] newImageData)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| newImageData | Byte[] | The new image's data. |
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| ArgumentNullException | When newImageData parameter is null. |
 
 ### See Also
 
@@ -25,11 +35,21 @@ public void ReplaceImage(byte[] newImageData)
 
 ## ReplaceImage(IImage) {#replaceimage}
 
-Replaces image data. Attention: when Image is metafile - it will be rasterized. Use ReplaceImage(byte[]) instead The new image.When newImage parameter is null.
+Replaces image data. Attention: when Image is metafile - it will be rasterized. Use ReplaceImage(byte[]) instead
 
 ```csharp
 public void ReplaceImage(IImage newImage)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| newImage | IImage | The new image. |
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| ArgumentNullException | When newImage parameter is null. |
 
 ### See Also
 
@@ -42,11 +62,21 @@ public void ReplaceImage(IImage newImage)
 
 ## ReplaceImage(IPPImage) {#replaceimage_1}
 
-Replaces image data. The new IPPImage.When newImage parameter is null.
+Replaces image data.
 
 ```csharp
 public void ReplaceImage(IPPImage newImage)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| newImage | IPPImage | The new IPPImage. |
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| ArgumentNullException | When newImage parameter is null. |
 
 ### See Also
 

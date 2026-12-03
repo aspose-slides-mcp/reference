@@ -15,6 +15,10 @@ Gets the series group by series.
 public IChartSeriesGroup this[IChartSeries ofSeries] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| ofSeries | The of series. |
+
 ### See Also
 
 * interface [IChartSeriesGroup](../../ichartseriesgroup)
@@ -32,6 +36,10 @@ Gets the series group by index.
 ```csharp
 public IChartSeriesGroup this[int index] { get; }
 ```
+
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
 
 ### See Also
 

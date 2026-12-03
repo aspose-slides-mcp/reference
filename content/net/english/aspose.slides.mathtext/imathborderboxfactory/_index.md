@@ -3,7 +3,7 @@ title: IMathBorderBoxFactory
 second_title: Aspose.Sildes for .NET API Reference
 description: Allows to create a math border box
 type: docs
-weight: 8200
+weight: 8290
 url: /aspose.slides.mathtext/imathborderboxfactory/
 ---
 

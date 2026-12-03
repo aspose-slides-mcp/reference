@@ -15,6 +15,10 @@ Allows to get base IEffectParamSource interface. Read-only [`IEffectParamSource`
 public IEffectParamSource AsIEffectParamSource { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IEffectParamSource](../../ieffectparamsource)

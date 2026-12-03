@@ -15,6 +15,10 @@ Allows to get base ILayoutable interface. Read-only [`ILayoutable`](../../ilayou
 public ILayoutable AsILayoutable { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [ILayoutable](../../ilayoutable)

@@ -3,7 +3,7 @@ title: MathAccentFactory
 second_title: Aspose.Sildes for .NET API Reference
 description: Allows to create a math accent
 type: docs
-weight: 8560
+weight: 8650
 url: /aspose.slides.mathtext/mathaccentfactory/
 ---
 

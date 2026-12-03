@@ -19,7 +19,7 @@ public IChartDataPoint this[int index] { get; }
 | --- | --- |
 | index | Index. |
 
-### Return Value
+### Property Value
 
 Chart data point.
 

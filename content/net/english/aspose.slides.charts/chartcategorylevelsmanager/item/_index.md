@@ -15,6 +15,10 @@ Returns IChartDataCell object for defined level.
 public IChartDataCell this[int level] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| level | The level. |
+
 ### See Also
 
 * interface [IChartDataCell](../../ichartdatacell)

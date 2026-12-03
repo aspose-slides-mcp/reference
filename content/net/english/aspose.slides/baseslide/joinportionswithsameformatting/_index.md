@@ -31,6 +31,10 @@ Joins runs with same formatting in all paragraphs in all acceptable shapes.
 public virtual void JoinPortionsWithSameFormatting(IShapeCollection collection)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| collection | IShapeCollection | The collection. |
+
 ### See Also
 
 * interface [IShapeCollection](../../ishapecollection)

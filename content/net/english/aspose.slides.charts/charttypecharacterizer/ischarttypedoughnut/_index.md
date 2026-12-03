@@ -15,6 +15,14 @@ Return true if chartType is one of Doughnut subtypes. Subtypes set corresponds t
 public static bool IsChartTypeDoughnut(ChartType chartType)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| chartType | ChartType | The chart type. |
+
+### Return Value
+
+`true` if the condition is met; otherwise, `false`.
+
 ### See Also
 
 * enum [ChartType](../../charttype)

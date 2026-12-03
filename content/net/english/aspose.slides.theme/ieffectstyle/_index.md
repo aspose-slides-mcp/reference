@@ -3,7 +3,7 @@ title: IEffectStyle
 second_title: Aspose.Sildes for .NET API Reference
 description: Represents an effect style.
 type: docs
-weight: 11190
+weight: 11280
 url: /aspose.slides.theme/ieffectstyle/
 ---
 

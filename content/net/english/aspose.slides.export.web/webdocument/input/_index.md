@@ -1,7 +1,7 @@
 ---
 title: Input
 second_title: Aspose.Sildes for .NET API Reference
-description: 
+description: Returns collection of input elements templates of the document. Read-only Inputaspose.slides.export.web/webdocument/input.
 type: docs
 weight: 30
 url: /aspose.slides.export.web/webdocument/input/
@@ -9,8 +9,34 @@ url: /aspose.slides.export.web/webdocument/input/
 
 ## WebDocument.Input property
 
+Returns collection of input elements (templates) of the document. Read-only `Input`.
+
 ```csharp
 public Input Input { get; }
+```
+
+### Examples
+
+```csharp
+[C#]
+using (Presentation pres = new Presentation("pres.pptx"))
+{
+    var options = new WebDocumentOptions
+    {
+        TemplateEngine = new RazorTemplateEngine(),
+        OutputSaver = new FileOutputSaver(),
+        EmbedImages = false
+    };
+    
+    WebDocument document = new WebDocument(options);
+
+    // add "index-template.html" template with "index" template key to use it later (for Output).
+    // The model type is <Aspose.Slides.Presentation>.
+    document.Input.AddTemplate<Aspose.Slides.Presentation>("index", "index-template.html");
+    
+    /// ... set up other options of the document and then save the document
+    document.Save();
+}
 ```
 
 ### See Also

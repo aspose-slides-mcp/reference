@@ -15,6 +15,10 @@ Allows to get base IBehavior interface. Read-only IEnumerable.
 public IEnumerable AsIEnumerable { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IMotionPath](../../imotionpath)

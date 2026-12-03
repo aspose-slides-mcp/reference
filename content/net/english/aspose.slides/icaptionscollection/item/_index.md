@@ -15,6 +15,10 @@ Returns the closed captions at the specified index. Read-only [`ICaptions`](../.
 public ICaptions this[int index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### See Also
 
 * interface [ICaptions](../../icaptions)

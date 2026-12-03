@@ -15,6 +15,14 @@ Create an image from the stream.
 public static IImage FromStream(Stream stream)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | Stream | The stream. |
+
+### Return Value
+
+The image.
+
 ### See Also
 
 * interface [IImage](../../iimage)
@@ -31,6 +39,15 @@ Create an image from the stream.
 ```csharp
 public static IImage FromStream(Stream stream, bool useEmbeddedColorManagement)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | Stream | The stream. |
+| useEmbeddedColorManagement | Boolean | A value indicating whether the use embedded color management flag is set. |
+
+### Return Value
+
+The image.
 
 ### See Also
 
@@ -49,6 +66,16 @@ Create an image from the stream.
 public static IImage FromStream(Stream stream, bool useEmbeddedColorManagement, 
     bool validateImageData)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | Stream | The stream. |
+| useEmbeddedColorManagement | Boolean | A value indicating whether the use embedded color management flag is set. |
+| validateImageData | Boolean | A value indicating whether the validate image data flag is set. |
+
+### Return Value
+
+The image.
 
 ### See Also
 

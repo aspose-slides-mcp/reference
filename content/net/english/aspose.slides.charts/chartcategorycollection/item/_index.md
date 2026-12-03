@@ -15,7 +15,11 @@ Gets the element at the specified index.
 public IChartCategory this[int index] { get; }
 ```
 
-### Return Value
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
+### Property Value
 
 The element at the specified index.
 

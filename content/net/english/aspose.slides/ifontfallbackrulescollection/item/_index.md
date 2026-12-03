@@ -15,6 +15,10 @@ Gets the rule at the specified index. Read-only [`IFontFallBackRule`](../../ifon
 public IFontFallBackRule this[int index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### Examples
 
 ```csharp

@@ -3,7 +3,7 @@ title: VideoPlayModePreset
 second_title: Aspose.Sildes for .NET API Reference
 description: Constants which define how a video is played.
 type: docs
-weight: 11750
+weight: 11840
 url: /aspose.slides/videoplaymodepreset/
 ---
 
@@ -19,7 +19,7 @@ public enum VideoPlayModePreset
 
 | Name | Value | Description |
 | --- | --- | --- |
-| Mixed | `-1` |  |
+| Mixed | `-1` | Mixed video play mode. |
 | Auto | `0` | Play automatically. |
 | OnClick | `1` | Play only when the video frame is clicked on. |
 | AllSlides | `2` | Play on all slides. |

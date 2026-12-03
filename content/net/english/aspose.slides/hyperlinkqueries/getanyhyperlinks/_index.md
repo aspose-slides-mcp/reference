@@ -15,6 +15,10 @@ Get all IHyperlinkContainer subobjects that contain not null HyperlinkMouseOver.
 public IList<IHyperlinkContainer> GetAnyHyperlinks()
 ```
 
+### Return Value
+
+The collection of items.
+
 ### See Also
 
 * interface [IHyperlinkContainer](../../ihyperlinkcontainer)

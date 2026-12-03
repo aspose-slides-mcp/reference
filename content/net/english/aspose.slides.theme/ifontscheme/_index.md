@@ -3,7 +3,7 @@ title: IFontScheme
 second_title: Aspose.Sildes for .NET API Reference
 description: Stores theme-defined fonts.
 type: docs
-weight: 11270
+weight: 11360
 url: /aspose.slides.theme/ifontscheme/
 ---
 

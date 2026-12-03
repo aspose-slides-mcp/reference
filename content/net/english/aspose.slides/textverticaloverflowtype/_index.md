@@ -3,7 +3,7 @@ title: TextVerticalOverflowType
 second_title: Aspose.Sildes for .NET API Reference
 description: Represents text vertical overflow type.
 type: docs
-weight: 11040
+weight: 11130
 url: /aspose.slides/textverticaloverflowtype/
 ---
 
@@ -19,10 +19,10 @@ public enum TextVerticalOverflowType : sbyte
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | `-1` |  |
-| Overflow | `0` |  |
-| Ellipsis | `1` |  |
-| Clip | `2` |  |
+| NotDefined | `-1` | Not Defined text vertical overflow type. |
+| Overflow | `0` | Overflow text vertical type. |
+| Ellipsis | `1` | Ellipsis text vertical overflow type. |
+| Clip | `2` | Clip text vertical overflow type. |
 
 ### See Also
 

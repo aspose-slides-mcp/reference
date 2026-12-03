@@ -15,6 +15,10 @@ Allows to get base IImageTransformOperation interface. Read-only [`IImageTransfo
 public IImageTransformOperation AsIImageTransformOperation { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IImageTransformOperation](../../iimagetransformoperation)

@@ -15,6 +15,10 @@ Returns the drawing guide by index. Read-only [`IDrawingGuide`](../../idrawinggu
 public IDrawingGuide this[int index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### See Also
 
 * interface [IDrawingGuide](../../idrawingguide)

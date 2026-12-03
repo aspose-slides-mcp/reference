@@ -15,6 +15,10 @@ Allows to get base IBaseShapeLock interface. Read-only [`IBaseShapeLock`](../../
 public IBaseShapeLock AsIBaseShapeLock { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IBaseShapeLock](../../ibaseshapelock)

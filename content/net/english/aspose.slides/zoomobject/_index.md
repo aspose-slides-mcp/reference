@@ -3,7 +3,7 @@ title: ZoomObject
 second_title: Aspose.Sildes for .NET API Reference
 description: Represents an Zoom object in a slide.
 type: docs
-weight: 11890
+weight: 11980
 url: /aspose.slides/zoomobject/
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: GetByType
 second_title: Aspose.Sildes for .NET API Reference
-description: Returns the first layout slide of specified type. A type of layout slide to find.LayoutSlideaspose.slides/layoutslide with specified type or null if no layouts found.
+description: Returns the first layout slide of specified type.
 type: docs
 weight: 60
 url: /aspose.slides/layoutslidecollection/getbytype/
@@ -9,11 +9,19 @@ url: /aspose.slides/layoutslidecollection/getbytype/
 
 ## LayoutSlideCollection.GetByType method
 
-Returns the first layout slide of specified type. A type of layout slide to find.[`LayoutSlide`](../../layoutslide) with specified type or null if no layouts found.
+Returns the first layout slide of specified type.
 
 ```csharp
 public ILayoutSlide GetByType(SlideLayoutType type)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| type | SlideLayoutType | A type of layout slide to find. |
+
+### Return Value
+
+[`LayoutSlide`](../../layoutslide) with specified type or null if no layouts found.
 
 ### See Also
 

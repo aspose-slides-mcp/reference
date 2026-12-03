@@ -25,11 +25,16 @@ public OleEmbeddedDataInfo()
 
 ## OleEmbeddedDataInfo(byte[], string) {#constructor_1}
 
-Creates a new instance of an embedded data info for OLE object. File data of an embedded OLE object Byte[].File extension for the current embedded OLE object String.
+Creates a new instance of an embedded data info for OLE object.
 
 ```csharp
 public OleEmbeddedDataInfo(byte[] embeddedFileData, string embeddedFileExtension)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| embeddedFileData | Byte[] | The file data of the embedded OLE object. |
+| embeddedFileExtension | String | The file extension of the embedded OLE object. |
 
 ### See Also
 

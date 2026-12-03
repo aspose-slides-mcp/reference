@@ -15,6 +15,10 @@ Gets mathematical equation in LaTeX format
 public string ToLatex()
 ```
 
+### Return Value
+
+The string value.
+
 ### Examples
 
 Example:

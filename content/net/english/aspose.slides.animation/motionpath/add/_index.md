@@ -18,10 +18,14 @@ public IMotionCmdPath Add(MotionCommandPathType type, PointF[] pts, MotionPathPo
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | MotionCommandPathType |  |
-| pts | PointF[] |  |
-| ptsType | MotionPathPointsType |  |
-| bRelativeCoord | Boolean |  |
+| type | MotionCommandPathType | The type. |
+| pts | PointF[] | The array of point f items. |
+| ptsType | MotionPathPointsType | The pts type. |
+| bRelativeCoord | Boolean | A value indicating whether the b relative coord flag is set. |
+
+### Return Value
+
+The motion cmd path.
 
 ### See Also
 

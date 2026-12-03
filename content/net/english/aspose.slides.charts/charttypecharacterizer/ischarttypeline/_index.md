@@ -15,6 +15,14 @@ Return true if chartType is one of Line subtypes. Subtypes set corresponds to th
 public static bool IsChartTypeLine(ChartType chartType)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| chartType | ChartType | The chart type. |
+
+### Return Value
+
+`true` if the condition is met; otherwise, `false`.
+
 ### See Also
 
 * enum [ChartType](../../charttype)

@@ -15,6 +15,10 @@ Gets the data label for the data point with the specified index.
 public IDataLabel this[int index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### Remarks
 
 Alternate way to access data label is: - SeriesEx.DataPoints[i].Label - manage label properties.

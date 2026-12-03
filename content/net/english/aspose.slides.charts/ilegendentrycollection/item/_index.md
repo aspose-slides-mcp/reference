@@ -15,6 +15,10 @@ Gets properties of the legend entry corresponding to Chart.ChartData.Series[0].D
 public ILegendEntryProperties this[int index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### See Also
 
 * interface [ILegendEntryProperties](../../ilegendentryproperties)

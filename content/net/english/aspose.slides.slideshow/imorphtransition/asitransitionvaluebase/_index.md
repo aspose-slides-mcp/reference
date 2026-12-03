@@ -15,6 +15,10 @@ Allows to get base ITransitionValueBase interface. Read-only [`ITransitionValueB
 public ITransitionValueBase AsITransitionValueBase { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [ITransitionValueBase](../../itransitionvaluebase)

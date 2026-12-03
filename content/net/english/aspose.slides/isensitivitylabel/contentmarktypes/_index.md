@@ -15,7 +15,7 @@ Returns the list of types of content marking that ought to be applied to a file.
 public IList<SensitivityLabelContentType> ContentMarkTypes { get; }
 ```
 
-### Return Value
+### Property Value
 
 A list of content types [`SensitivityLabelContentType`](../../sensitivitylabelcontenttype)
 

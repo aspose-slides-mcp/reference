@@ -19,6 +19,10 @@ public bool Remove(IBehaviorProperty item)
 | --- | --- | --- |
 | item | IBehaviorProperty | Property to remove. |
 
+### Return Value
+
+`true` if the item was removed; otherwise, `false`.
+
 ### See Also
 
 * interface [IBehaviorProperty](../../ibehaviorproperty)
@@ -39,6 +43,10 @@ public bool Remove(string propertyValue)
 | Parameter | Type | Description |
 | --- | --- | --- |
 | propertyValue | String | Value of the property to remove. |
+
+### Return Value
+
+`true` if the item was removed; otherwise, `false`.
 
 ### See Also
 

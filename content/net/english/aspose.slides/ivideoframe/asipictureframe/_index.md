@@ -15,6 +15,10 @@ Allows to get base IPictureFrame interface. Read-only [`IPictureFrame`](../../ip
 public IPictureFrame AsIPictureFrame { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IPictureFrame](../../ipictureframe)

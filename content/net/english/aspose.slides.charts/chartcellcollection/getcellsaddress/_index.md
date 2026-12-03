@@ -15,6 +15,10 @@ Returns address of the set of cells in workbook.
 public string GetCellsAddress()
 ```
 
+### Return Value
+
+The cells address.
+
 ### See Also
 
 * class [ChartCellCollection](../../chartcellcollection)

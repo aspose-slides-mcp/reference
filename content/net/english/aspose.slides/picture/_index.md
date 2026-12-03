@@ -3,7 +3,7 @@ title: Picture
 second_title: Aspose.Sildes for .NET API Reference
 description: Represents a picture in a presentation.
 type: docs
-weight: 9400
+weight: 9490
 url: /aspose.slides/picture/
 ---
 

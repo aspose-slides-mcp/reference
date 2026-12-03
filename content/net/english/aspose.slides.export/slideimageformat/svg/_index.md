@@ -19,6 +19,10 @@ public static SlideImageFormat Svg(SVGOptions options)
 | --- | --- | --- |
 | options | SVGOptions | Options for SVG export. |
 
+### Return Value
+
+The result of the operation.
+
 ### See Also
 
 * class [SVGOptions](../../svgoptions)

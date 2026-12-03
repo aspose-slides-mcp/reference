@@ -3,7 +3,7 @@ title: MathRowSpacingRule
 second_title: Aspose.Sildes for .NET API Reference
 description: The type of vertical spacing between columns in a matrix or array
 type: docs
-weight: 9000
+weight: 9090
 url: /aspose.slides.mathtext/mathrowspacingrule/
 ---
 

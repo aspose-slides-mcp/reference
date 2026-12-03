@@ -19,7 +19,7 @@ public IAdjustValue this[int index] { get; }
 | --- | --- |
 | index | adjustment's index. |
 
-### Return Value
+### Property Value
 
 [`AdjustValue`](../../adjustvalue).
 

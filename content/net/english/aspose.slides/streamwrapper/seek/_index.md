@@ -15,6 +15,15 @@ Sets the position within the current stream
 public long Seek(long offset, SeekOrigin origin)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| offset | Int64 | The offset. |
+| origin | SeekOrigin | The origin. |
+
+### Return Value
+
+The integer value.
+
 ### See Also
 
 * class [StreamWrapper](../../streamwrapper)

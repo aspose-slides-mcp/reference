@@ -3,7 +3,7 @@ title: TransitionEightDirectionType
 second_title: Aspose.Sildes for .NET API Reference
 description: Represent eight direction transition types.
 type: docs
-weight: 10380
+weight: 10470
 url: /aspose.slides.slideshow/transitioneightdirectiontype/
 ---
 
@@ -19,14 +19,14 @@ public enum TransitionEightDirectionType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| LeftDown | `0` |  |
-| LeftUp | `1` |  |
-| RightDown | `2` |  |
-| RightUp | `3` |  |
-| Left | `4` |  |
-| Up | `5` |  |
-| Down | `6` |  |
-| Right | `7` |  |
+| LeftDown | `0` | Left Down transition direction. |
+| LeftUp | `1` | Left Up transition direction. |
+| RightDown | `2` | Right Down transition direction. |
+| RightUp | `3` | Right Up transition direction. |
+| Left | `4` | Left transition direction. |
+| Up | `5` | Up transition direction. |
+| Down | `6` | Down transition direction. |
+| Right | `7` | Right transition direction. |
 
 ### See Also
 

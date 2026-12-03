@@ -15,6 +15,10 @@ Allows to get base IAccessiblePVIObject interface. Read-only [`IAccessiblePVIObj
 public IAccessiblePVIObject<IOuterShadowEffectiveData> AsIAccessiblePVIObject { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IAccessiblePVIObject&lt;T&gt;](../../../aspose.slides/iaccessiblepviobject-1)

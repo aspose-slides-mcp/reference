@@ -20,6 +20,10 @@ public static HtmlFormatter CreateDocumentFormatter(string css, bool showSlideTi
 | css | String | Specifies CSS for this file. |
 | showSlideTitle | Boolean | Add slide title if there is one above slide image. |
 
+### Return Value
+
+The created document formatter.
+
 ### See Also
 
 * class [HtmlFormatter](../../htmlformatter)

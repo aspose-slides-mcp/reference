@@ -27,8 +27,8 @@ True if the presentation is protected with open password and the password is cor
 
 | exception | condition |
 | --- | --- |
-| InvalidOperationException |  |
-| NotSupportedException |  |
+| InvalidOperationException | Thrown when the operation is not valid in the current state. |
+| NotSupportedException | Thrown when the operation is not supported. |
 
 ### Remarks
 

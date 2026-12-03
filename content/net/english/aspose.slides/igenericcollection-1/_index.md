@@ -17,7 +17,7 @@ public interface IGenericCollection<T> : ICollection, IEnumerable<T>
 
 | Parameter | Description |
 | --- | --- |
-| T |  |
+| T | The type of elements in the collection. |
 
 ## Properties
 

@@ -15,6 +15,10 @@ Get the frame for the current time position previously set with the [`SetTimePos
 public IImage GetFrame()
 ```
 
+### Return Value
+
+The frame.
+
 ### See Also
 
 * interface [IImage](../../../aspose.slides/iimage)

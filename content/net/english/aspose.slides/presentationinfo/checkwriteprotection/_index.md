@@ -27,7 +27,7 @@ True if the presentation is write protected and the password is correct. False o
 
 | exception | condition |
 | --- | --- |
-| InvalidOperationException |  |
+| InvalidOperationException | Thrown when the operation is not valid in the current state. |
 
 ### Remarks
 

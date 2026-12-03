@@ -3,7 +3,7 @@ title: IMathGroupingCharacterFactory
 second_title: Aspose.Sildes for .NET API Reference
 description: Allows to create a math grouping character
 type: docs
-weight: 8320
+weight: 8410
 url: /aspose.slides.mathtext/imathgroupingcharacterfactory/
 ---
 

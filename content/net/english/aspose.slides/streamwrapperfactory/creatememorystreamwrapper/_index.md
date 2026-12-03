@@ -15,6 +15,10 @@ Creates MemoryStream wrapper.
 public IStreamWrapper CreateMemoryStreamWrapper()
 ```
 
+### Return Value
+
+The created memory stream wrapper.
+
 ### See Also
 
 * interface [IStreamWrapper](../../istreamwrapper)
@@ -31,6 +35,14 @@ Creates MemoryStream wrapper based on the specified byte array.
 ```csharp
 public IStreamWrapper CreateMemoryStreamWrapper(byte[] buffer)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| buffer | Byte[] | The buffer. |
+
+### Return Value
+
+The created memory stream wrapper.
 
 ### See Also
 

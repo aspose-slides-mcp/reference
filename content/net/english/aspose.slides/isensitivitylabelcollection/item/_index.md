@@ -15,6 +15,10 @@ Returns the sensitivity label by index. Read-only [`ISensitivityLabel`](../../is
 public ISensitivityLabel this[int index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### See Also
 
 * interface [ISensitivityLabel](../../isensitivitylabel)

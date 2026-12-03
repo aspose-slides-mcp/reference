@@ -19,6 +19,10 @@ public static HtmlFormatter CreateCustomFormatter(IHtmlFormattingController form
 | --- | --- | --- |
 | formattingController | IHtmlFormattingController | Callback interface which controls html file generation. |
 
+### Return Value
+
+The created custom formatter.
+
 ### See Also
 
 * interface [IHtmlFormattingController](../../ihtmlformattingcontroller)

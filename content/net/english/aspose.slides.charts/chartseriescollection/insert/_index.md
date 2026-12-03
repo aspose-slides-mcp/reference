@@ -15,6 +15,15 @@ Creates new chart series and inserts it into the collection.
 public IChartSeries Insert(int index, ChartType type)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | Int32 | The zero-based index. |
+| type | ChartType | The type. |
+
+### Return Value
+
+The chart series.
+
 ### See Also
 
 * interface [IChartSeries](../../ichartseries)

@@ -15,6 +15,10 @@ Allows to get base IShape interface. Read-only [`IShape`](../../ishape).
 public IShape AsIShape { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IShape](../../ishape)

@@ -25,6 +25,7 @@ is_root: true
 | [Aspose.Slides.Import](./aspose.slides.import) | Contains classes importing data into Microsoft PowerPoint presentations. |
 | [Aspose.Slides.Ink](./aspose.slides.ink) | Contains classes for work with Ink. |
 | [Aspose.Slides.LowCode](./aspose.slides.lowcode) | Contains classes and methods to handle complex general operations in a low code way. |
+| [Aspose.Slides.MailMerge](./aspose.slides.mailmerge) |  |
 | [Aspose.Slides.MathText](./aspose.slides.mathtext) | Contains classes for work with mathematical text in Microsoft PowerPoint presentations. |
 | [Aspose.Slides.SlideShow](./aspose.slides.slideshow) | Contains classes for managing slideshows and slide transitions |
 | [Aspose.Slides.SmartArt](./aspose.slides.smartart) | Contains classes for work with SmartArt objects |

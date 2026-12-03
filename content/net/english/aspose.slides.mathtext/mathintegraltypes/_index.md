@@ -3,7 +3,7 @@ title: MathIntegralTypes
 second_title: Aspose.Sildes for .NET API Reference
 description: Mathematical integral types
 type: docs
-weight: 8810
+weight: 8900
 url: /aspose.slides.mathtext/mathintegraltypes/
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Initials
 second_title: Aspose.Sildes for .NET API Reference
-description: Returns or sets the authors initials. Read/write String.
+description: Gets or sets the authors initials. Read/write String.
 type: docs
 weight: 20
 url: /aspose.slides/icommentauthor/initials/
@@ -9,11 +9,17 @@ url: /aspose.slides/icommentauthor/initials/
 
 ## ICommentAuthor.Initials property
 
-Returns or sets the authors initials. Read/write String.
+Gets or sets the author's initials. Read/write String.
 
 ```csharp
 public string Initials { get; set; }
 ```
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| [PptxEditException](../../pptxeditexception) | Thrown when an author with the supplied initials and the current name already exists in the collection. |
 
 ### See Also
 

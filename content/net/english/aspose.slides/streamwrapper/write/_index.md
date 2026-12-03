@@ -15,6 +15,12 @@ writes a sequence of bytes to the current stream and advances the current positi
 public void Write(byte[] buffer, int offset, int count)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| buffer | Byte[] | The buffer. |
+| offset | Int32 | The offset. |
+| count | Int32 | The number of elements. |
+
 ### See Also
 
 * class [StreamWrapper](../../streamwrapper)

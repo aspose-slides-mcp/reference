@@ -3,7 +3,7 @@ title: MathSubscriptElementFactory
 second_title: Aspose.Sildes for .NET API Reference
 description: Allows to create IMathSubscriptElement
 type: docs
-weight: 9030
+weight: 9120
 url: /aspose.slides.mathtext/mathsubscriptelementfactory/
 ---
 

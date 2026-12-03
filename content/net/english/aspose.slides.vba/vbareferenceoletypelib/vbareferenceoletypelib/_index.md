@@ -15,6 +15,11 @@ This constructor creates new OLE Automation type library reference.
 public VbaReferenceOleTypeLib(string name, string libid)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | The name. |
+| libid | String | The libid. |
+
 ### See Also
 
 * class [VbaReferenceOleTypeLib](../../vbareferenceoletypelib)

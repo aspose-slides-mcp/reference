@@ -31,6 +31,10 @@ Copy constructor that initializes a new instance of a Paragraph class.
 public Paragraph(Paragraph para)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| para | Paragraph | The para. |
+
 ### See Also
 
 * class [Paragraph](../../paragraph)

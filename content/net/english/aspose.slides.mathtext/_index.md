@@ -3,7 +3,7 @@ title: Aspose.Slides.MathText
 second_title: Aspose.Sildes for .NET API Reference
 description: Contains classes for work with mathematical text in Microsoft PowerPoint presentations.
 type: docs
-weight: 140
+weight: 150
 url: /aspose.slides.mathtext/
 ---
 

@@ -15,6 +15,10 @@ Get all IHyperlinkContainer subobjects that contain not null HyperlinkClick. Wit
 public IList<IHyperlinkContainer> GetHyperlinkClicks()
 ```
 
+### Return Value
+
+The collection of items.
+
 ### See Also
 
 * interface [IHyperlinkContainer](../../ihyperlinkcontainer)

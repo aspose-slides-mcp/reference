@@ -15,6 +15,10 @@ A rotation is defined through the use of a latitude coordinate, a longitude coor
 public float[] GetRotation()
 ```
 
+### Return Value
+
+An array of float items.
+
 ### See Also
 
 * class [Camera](../../camera)

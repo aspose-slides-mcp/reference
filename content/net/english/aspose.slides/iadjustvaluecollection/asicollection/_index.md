@@ -15,6 +15,10 @@ Allows to get base ICollection interface. Read-only ICollection.
 public ICollection AsICollection { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IAdjustValueCollection](../../iadjustvaluecollection)

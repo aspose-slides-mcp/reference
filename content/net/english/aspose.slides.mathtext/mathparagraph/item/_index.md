@@ -19,7 +19,7 @@ public IMathBlock this[int index] { get; set; }
 | --- | --- |
 | index | The zero-based index of the item to get |
 
-### Return Value
+### Property Value
 
 The block of a mathematical text.
 

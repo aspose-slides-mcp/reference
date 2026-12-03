@@ -20,6 +20,10 @@ public IDrawingGuide Add(Orientation orientation, float position)
 | orientation | Orientation | Orientation of the drawing guide. |
 | position | Single | Position of the the drawing guide in points. |
 
+### Return Value
+
+The drawing guide.
+
 ### See Also
 
 * interface [IDrawingGuide](../../idrawingguide)

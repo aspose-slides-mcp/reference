@@ -15,6 +15,12 @@ Initializes a new instance of the MathLimit class.
 public MathLimit(IMathElement baseArg, IMathElement limit, bool upperLimit)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| baseArg | IMathElement | The base argument. |
+| limit | IMathElement | The limit. |
+| upperLimit | Boolean | A value indicating whether the upper limit flag is set. |
+
 ### Examples
 
 Example:
@@ -40,6 +46,11 @@ Initializes a new instance of the MathLimit class with lower limit
 ```csharp
 public MathLimit(IMathElement baseArg, IMathElement limit)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| baseArg | IMathElement | The base argument. |
+| limit | IMathElement | The limit. |
 
 ### Examples
 

@@ -3,7 +3,7 @@ title: PresentationInfo
 second_title: Aspose.Sildes for .NET API Reference
 description: Information about presentation file
 type: docs
-weight: 9640
+weight: 9730
 url: /aspose.slides/presentationinfo/
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: TargetSection
 second_title: Aspose.Sildes for .NET API Reference
-description: Gets or sets the section object that the Section Zoom object is linked to. Read/write ISectionaspose.slides/isection.
+description: Gets or sets the section object that the Section Zoom object links to. Read/write ISectionaspose.slides/isection.
 type: docs
 weight: 20
 url: /aspose.slides/isectionzoomframe/targetsection/
@@ -9,15 +9,22 @@ url: /aspose.slides/isectionzoomframe/targetsection/
 
 ## ISectionZoomFrame.TargetSection property
 
-Gets or sets the section object that the Section Zoom object is linked to. Read/write [`ISection`](../../isection).
+Gets or sets the section object that the Section Zoom object links to. Read/write [`ISection`](../../isection).
 
 ```csharp
 public ISection TargetSection { get; set; }
 ```
 
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| ArgumentNullException | The property is set to `null`. |
+| ArgumentException | The specified section has no starting slide, or its starting slide belongs to a different presentation than the current target slide. This exception also occurs if the specified section is not a member of a presentation's section collection. |
+
 ### Examples
 
-This example demonstrates changing target section and creates a new image for the section zoom object:
+Next example demonstrates changing target section and creates new image for the section zoom object:
 
 ```csharp
 [C#]

@@ -15,6 +15,10 @@ Get coordinates of the beginning of the portion. The X coordinate of point repre
 public PointF GetCoordinates()
 ```
 
+### Return Value
+
+The coordinates.
+
 ### See Also
 
 * class [Portion](../../portion)

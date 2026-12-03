@@ -15,6 +15,10 @@ Delete grouping item for defined level.
 public void DeleteGroupingItem(int level)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| level | Int32 | The level. |
+
 ### See Also
 
 * class [ChartCategoryLevelsManager](../../chartcategorylevelsmanager)

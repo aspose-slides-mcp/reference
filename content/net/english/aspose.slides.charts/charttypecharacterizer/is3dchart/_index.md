@@ -15,6 +15,14 @@ Return true if *chartType* is one of 3D chart types.
 public static bool Is3DChart(ChartType chartType)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| chartType | ChartType | The chart type. |
+
+### Return Value
+
+`true` if the condition is met; otherwise, `false`.
+
 ### See Also
 
 * enum [ChartType](../../charttype)

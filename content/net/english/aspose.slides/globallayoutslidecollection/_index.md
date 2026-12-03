@@ -33,7 +33,7 @@ public sealed class GlobalLayoutSlideCollection : LayoutSlideCollection,
 | [AddClone](../../aspose.slides/globallayoutslidecollection/addclone#addclone)(ILayoutSlide) | Adds a copy of a specified layout slide to the presentation. |
 | [AddClone](../../aspose.slides/globallayoutslidecollection/addclone#addclone_1)(ILayoutSlide, IMasterSlide) | Adds a copy of a specified layout slide to the presentation. |
 | [CopyTo](../../aspose.slides/layoutslidecollection/copyto)(Array, int) | Copies all elements from the collection to the specified array. |
-| [GetByType](../../aspose.slides/layoutslidecollection/getbytype)(SlideLayoutType) | Returns the first layout slide of specified type. A type of layout slide to find.[`LayoutSlide`](../layoutslide) with specified type or null if no layouts found. |
+| [GetByType](../../aspose.slides/layoutslidecollection/getbytype)(SlideLayoutType) | Returns the first layout slide of specified type. |
 | [GetEnumerator](../../aspose.slides/layoutslidecollection/getenumerator)() | Returns an enumerator that iterates through the collection. |
 | [Remove](../../aspose.slides/layoutslidecollection/remove)(ILayoutSlide) | Removes a layout from the collection. |
 | [RemoveUnused](../../aspose.slides/layoutslidecollection/removeunused)() | Removes unused layout slides (layout slides whose HasDependingSlides is false). |

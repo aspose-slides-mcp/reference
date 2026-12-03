@@ -15,6 +15,10 @@ Returns element by index.
 public ITextAnimation this[int index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### See Also
 
 * interface [ITextAnimation](../../itextanimation)
@@ -34,7 +38,11 @@ public ITextAnimation[] this[IShape shape] { get; }
 
 | Parameter | Description |
 | --- | --- |
-| shape |  |
+| shape | The shape. |
+
+### Property Value
+
+The element at the specified index.
 
 ### See Also
 

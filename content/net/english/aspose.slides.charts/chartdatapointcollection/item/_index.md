@@ -15,6 +15,10 @@ Returns the series data point by index (its serial number in this collection).
 public IChartDataPoint this[int index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### See Also
 
 * interface [IChartDataPoint](../../ichartdatapoint)
@@ -31,6 +35,10 @@ Return index (serial number) of data point in this collection.
 ```csharp
 public int this[IChartDataPoint pt] { get; }
 ```
+
+| Parameter | Description |
+| --- | --- |
+| pt | The pt. |
 
 ### See Also
 

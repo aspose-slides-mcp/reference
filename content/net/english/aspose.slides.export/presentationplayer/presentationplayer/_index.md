@@ -17,7 +17,7 @@ public PresentationPlayer(PresentationAnimationsGenerator generator, double fps)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| generator | PresentationAnimationsGenerator |  |
+| generator | PresentationAnimationsGenerator | The generator. |
 | fps | Double | Frames per second (FPS) |
 
 ### See Also

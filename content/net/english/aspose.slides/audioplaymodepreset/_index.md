@@ -19,7 +19,7 @@ public enum AudioPlayModePreset
 
 | Name | Value | Description |
 | --- | --- | --- |
-| Mixed | `-1` |  |
+| Mixed | `-1` | Mixed audio play mode. |
 | Auto | `0` | Play automatically. |
 | OnClick | `1` | Play only when the icon is clicked on. |
 | AllSlides | `2` | Play on all slides. Please use [`PlayAcrossSlides`](../iaudioframe/playacrossslides) property instead. This element is out of date since PowerPoint 2013. |

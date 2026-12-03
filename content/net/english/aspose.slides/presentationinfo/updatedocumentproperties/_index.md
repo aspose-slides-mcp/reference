@@ -15,6 +15,10 @@ Updates properties of binded presentation.
 public void UpdateDocumentProperties(IDocumentProperties documentProperties)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| documentProperties | IDocumentProperties | The document properties. |
+
 ### Examples
 
 This sample shows how to call the `UpdateDocumentProperties` method to update the document properties returned by call of the [`ReadDocumentProperties`](../readdocumentproperties) method.

@@ -15,6 +15,10 @@ Allows to get base IMathElementCollection interface [`IMathElementCollection`](.
 public IMathElementCollection AsIMathElementCollection { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IMathElementCollection](../../imathelementcollection)

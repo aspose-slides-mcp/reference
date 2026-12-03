@@ -3,7 +3,7 @@ title: TransitionCornerAndCenterDirectionType
 second_title: Aspose.Sildes for .NET API Reference
 description: Specifies a direction restricted to the corners and center.
 type: docs
-weight: 10360
+weight: 10450
 url: /aspose.slides.slideshow/transitioncornerandcenterdirectiontype/
 ---
 
@@ -19,11 +19,11 @@ public enum TransitionCornerAndCenterDirectionType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| LeftDown | `0` |  |
-| LeftUp | `1` |  |
-| RightDown | `2` |  |
-| RightUp | `3` |  |
-| Center | `4` |  |
+| LeftDown | `0` | Left Down transition corner and center direction type. |
+| LeftUp | `1` | Left Up transition corner and center direction type. |
+| RightDown | `2` | Right Down transition corner and center direction type. |
+| RightUp | `3` | Right Up transition corner and center direction type. |
+| Center | `4` | Center transition corner and direction type. |
 
 ### See Also
 

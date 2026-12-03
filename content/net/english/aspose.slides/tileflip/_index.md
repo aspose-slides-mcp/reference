@@ -3,7 +3,7 @@ title: TileFlip
 second_title: Aspose.Sildes for .NET API Reference
 description: Defines tile flipping mode.
 type: docs
-weight: 11520
+weight: 11610
 url: /aspose.slides/tileflip/
 ---
 
@@ -19,11 +19,11 @@ public enum TileFlip
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | `-1` |  |
-| NoFlip | `0` |  |
-| FlipX | `1` |  |
-| FlipY | `2` |  |
-| FlipBoth | `3` |  |
+| NotDefined | `-1` | Not Defined tile flip mode. |
+| NoFlip | `0` | No Flip tile mode. |
+| FlipX | `1` | Flip X tile mode. |
+| FlipY | `2` | Flip Y tile mode. |
+| FlipBoth | `3` | Flip Both tile mode. |
 
 ### See Also
 

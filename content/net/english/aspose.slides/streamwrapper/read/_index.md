@@ -15,6 +15,12 @@ Reads a sequence of bytes from the current stream and advances the position with
 public void Read(byte[] buffer, int offset, int count)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| buffer | Byte[] | The buffer. |
+| offset | Int32 | The offset. |
+| count | Int32 | The number of elements. |
+
 ### See Also
 
 * class [StreamWrapper](../../streamwrapper)

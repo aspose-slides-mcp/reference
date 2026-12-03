@@ -57,8 +57,8 @@ New slide.
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException |  |
-| [PptxEditException](../../pptxeditexception) |  |
+| ArgumentNullException | Thrown when the argument is `null`. |
+| [PptxEditException](../../pptxeditexception) | Thrown when the presentation cannot be edited. |
 
 ### Examples
 

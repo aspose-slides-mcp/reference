@@ -21,6 +21,10 @@ public delegate bool MarkdownImageSavingHandler(IImage image, ImageFormat format
 | format | ImageFormat | The image format. |
 | link | String& | The Markdown link to use when returning `true`. |
 
+### Return Value
+
+`true` if the condition is met; otherwise, `false`.
+
 ### See Also
 
 * interface [IImage](../../aspose.slides/iimage)

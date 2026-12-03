@@ -3,7 +3,7 @@ title: TransitionSoundMode
 second_title: Aspose.Sildes for .NET API Reference
 description: Represent sound mode of transition.
 type: docs
-weight: 10450
+weight: 10540
 url: /aspose.slides.slideshow/transitionsoundmode/
 ---
 
@@ -19,9 +19,9 @@ public enum TransitionSoundMode
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | `-1` |  |
-| StartSound | `0` |  |
-| StopPrevoiusSound | `1` |  |
+| NotDefined | `-1` | Not Defined transition sound mode. |
+| StartSound | `0` | Start Sound transition mode. |
+| StopPrevoiusSound | `1` | Stop Prevoius Sound transition mode. |
 
 ### See Also
 

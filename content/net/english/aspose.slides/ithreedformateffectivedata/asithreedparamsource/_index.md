@@ -15,6 +15,10 @@ Allows to get base IThreeDParamSource interface. Read-only [`IThreeDParamSource`
 public IThreeDParamSource AsIThreeDParamSource { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IThreeDParamSource](../../ithreedparamsource)

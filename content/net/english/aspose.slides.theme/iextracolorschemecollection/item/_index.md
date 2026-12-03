@@ -15,6 +15,10 @@ Returns an color scheme by index. Read-only [`IExtraColorScheme`](../../iextraco
 public IExtraColorScheme this[int index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### See Also
 
 * interface [IExtraColorScheme](../../iextracolorscheme)

@@ -3,7 +3,7 @@ title: SketchFormat
 second_title: Aspose.Sildes for .NET API Reference
 description: Represents properties for lines sketch format.
 type: docs
-weight: 9970
+weight: 10060
 url: /aspose.slides/sketchformat/
 ---
 

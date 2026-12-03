@@ -3,7 +3,7 @@ title: IInOutTransition
 second_title: Aspose.Sildes for .NET API Reference
 description: In-Out slide transition effect.
 type: docs
-weight: 10130
+weight: 10220
 url: /aspose.slides.slideshow/iinouttransition/
 ---
 

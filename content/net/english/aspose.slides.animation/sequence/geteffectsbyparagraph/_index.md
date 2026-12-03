@@ -15,6 +15,14 @@ Returns array of effects for the specified paragraph.
 public IEffect[] GetEffectsByParagraph(IParagraph paragraph)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| paragraph | IParagraph | The paragraph. |
+
+### Return Value
+
+An array of effect items.
+
 ### See Also
 
 * interface [IEffect](../../ieffect)

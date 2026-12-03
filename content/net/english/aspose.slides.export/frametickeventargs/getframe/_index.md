@@ -15,6 +15,10 @@ Get the current [`PresentationPlayer`](../../presentationplayer) frame.
 public IImage GetFrame()
 ```
 
+### Return Value
+
+The frame.
+
 ### Examples
 
 ```csharp

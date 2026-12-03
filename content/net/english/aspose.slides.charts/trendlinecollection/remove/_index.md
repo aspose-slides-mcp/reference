@@ -15,6 +15,10 @@ Removes the specified value.
 public void Remove(ITrendline value)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | ITrendline | The value. |
+
 ### See Also
 
 * interface [ITrendline](../../itrendline)

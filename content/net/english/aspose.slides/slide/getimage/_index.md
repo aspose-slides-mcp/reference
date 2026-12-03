@@ -112,6 +112,10 @@ Returns a Thumbnail Image object (20% of real size).
 public IImage GetImage()
 ```
 
+### Return Value
+
+The image.
+
 ### See Also
 
 * interface [IImage](../../iimage)

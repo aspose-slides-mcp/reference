@@ -15,6 +15,11 @@ Creates new OLE Automation type library reference.
 public IVbaReferenceOleTypeLib CreateOleTypeLibReference(string name, string libid)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | String | The name. |
+| libid | String | The libid. |
+
 ### Return Value
 
 New OLE Automation type library reference

@@ -15,6 +15,10 @@ Removes the embedded font
 public void RemoveEmbeddedFont(IFontData fontData)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fontData | IFontData | The font data. |
+
 ### See Also
 
 * interface [IFontData](../../ifontdata)

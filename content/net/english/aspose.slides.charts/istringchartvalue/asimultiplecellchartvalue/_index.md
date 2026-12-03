@@ -15,6 +15,10 @@ Allows to get base IMultipleCellChartValue interface. Read-only [`IMultipleCellC
 public IMultipleCellChartValue AsIMultipleCellChartValue { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IMultipleCellChartValue](../../imultiplecellchartvalue)

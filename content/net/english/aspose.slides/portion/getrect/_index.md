@@ -15,6 +15,10 @@ Get coordinates of rect that bounds portion. The rect includes all the lines of 
 public RectangleF GetRect()
 ```
 
+### Return Value
+
+The rect.
+
 ### Examples
 
 Example:
@@ -22,7 +26,7 @@ Example:
 ```csharp
 [C#]
 using (Presentation pres = new Presentation())
-
+{
    ISlide slide = pres.Slides[0];
    IAutoShape shape = slide.Shapes.AddAutoShape(ShapeType.Rectangle, 50, 50, 200, 50);
 
@@ -35,7 +39,7 @@ using (Presentation pres = new Presentation())
 
    RectangleF rect = shape.TextFrame.Paragraphs[0].Portions[1].GetRect();
    ...
-
+}
 ```
 
 ### See Also

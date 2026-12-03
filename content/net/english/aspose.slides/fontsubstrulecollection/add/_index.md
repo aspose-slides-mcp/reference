@@ -15,6 +15,10 @@ Adds the new font substitution rule to the collection
 public void Add(IFontSubstRule value)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | IFontSubstRule | The value. |
+
 ### See Also
 
 * interface [IFontSubstRule](../../ifontsubstrule)

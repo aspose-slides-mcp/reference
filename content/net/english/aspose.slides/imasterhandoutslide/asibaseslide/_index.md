@@ -15,6 +15,10 @@ Allows to get base IBaseSlide interface. Read-only [`IBaseSlide`](../../ibasesli
 public IBaseSlide AsIBaseSlide { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IBaseSlide](../../ibaseslide)

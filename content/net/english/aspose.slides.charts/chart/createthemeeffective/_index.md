@@ -15,6 +15,10 @@ Returns an effective theme for this chart.
 public IThemeEffectiveData CreateThemeEffective()
 ```
 
+### Return Value
+
+The created theme effective.
+
 ### See Also
 
 * interface [IThemeEffectiveData](../../../aspose.slides.theme/ithemeeffectivedata)

@@ -15,6 +15,10 @@ Allows to get base IHyperlinkContainer interface. Read-only [`IHyperlinkContaine
 public IHyperlinkContainer AsIHyperlinkContainer { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IHyperlinkContainer](../../ihyperlinkcontainer)

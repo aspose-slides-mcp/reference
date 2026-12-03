@@ -3,7 +3,7 @@ title: TabAlignment
 second_title: Aspose.Sildes for .NET API Reference
 description: Represents the tab alignment.
 type: docs
-weight: 10850
+weight: 10940
 url: /aspose.slides/tabalignment/
 ---
 

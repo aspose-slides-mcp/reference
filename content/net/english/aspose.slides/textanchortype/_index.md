@@ -3,7 +3,7 @@ title: TextAnchorType
 second_title: Aspose.Sildes for .NET API Reference
 description: text box alignment within a text area.
 type: docs
-weight: 10930
+weight: 11020
 url: /aspose.slides/textanchortype/
 ---
 
@@ -19,12 +19,12 @@ public enum TextAnchorType : sbyte
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | `-1` |  |
-| Top | `0` |  |
-| Center | `1` |  |
-| Bottom | `2` |  |
-| Justified | `3` |  |
-| Distributed | `4` |  |
+| NotDefined | `-1` | Not Defined text anchor type. |
+| Top | `0` | Top text anchor type. |
+| Center | `1` | Center text anchor type. |
+| Bottom | `2` | Bottom text anchor type. |
+| Justified | `3` | Justified text anchor type. |
+| Distributed | `4` | Distributed text anchor type. |
 
 ### See Also
 

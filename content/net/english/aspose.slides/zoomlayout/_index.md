@@ -3,7 +3,7 @@ title: ZoomLayout
 second_title: Aspose.Sildes for .NET API Reference
 description: Specifies the summary zoom layout.
 type: docs
-weight: 11880
+weight: 11970
 url: /aspose.slides/zoomlayout/
 ---
 

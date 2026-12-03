@@ -24,7 +24,7 @@ public static void ToTiff(Presentation pres, string outputFileName)
 
 | exception | condition |
 | --- | --- |
-| ArgumentException |  |
+| ArgumentException | Thrown when the argument is invalid. |
 
 ### Examples
 
@@ -62,7 +62,7 @@ public static void ToTiff(Presentation pres, string outputFileName, ITiffOptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentException |  |
+| ArgumentException | Thrown when the argument is invalid. |
 
 ### Examples
 

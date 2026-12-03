@@ -3,7 +3,7 @@ title: IShredTransition
 second_title: Aspose.Sildes for .NET API Reference
 description: Shred slide transition effect.
 type: docs
-weight: 10200
+weight: 10290
 url: /aspose.slides.slideshow/ishredtransition/
 ---
 

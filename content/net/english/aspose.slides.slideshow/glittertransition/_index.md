@@ -3,7 +3,7 @@ title: GlitterTransition
 second_title: Aspose.Sildes for .NET API Reference
 description: Glitter slide transition effect.
 type: docs
-weight: 10070
+weight: 10160
 url: /aspose.slides.slideshow/glittertransition/
 ---
 

@@ -17,7 +17,7 @@ public void SetTimePosition(double time)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| time | Double |  |
+| time | Double | The time. |
 
 ### See Also
 

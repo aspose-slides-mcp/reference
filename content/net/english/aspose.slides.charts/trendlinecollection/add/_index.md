@@ -15,6 +15,14 @@ Adds the new Trendline at the end of a collection and return it.
 public ITrendline Add(TrendlineType trendlineType)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| trendlineType | TrendlineType | The trendline type. |
+
+### Return Value
+
+The trendline.
+
 ### See Also
 
 * interface [ITrendline](../../itrendline)

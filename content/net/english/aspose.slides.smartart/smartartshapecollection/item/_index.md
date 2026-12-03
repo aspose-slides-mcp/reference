@@ -17,9 +17,9 @@ public ISmartArtShape this[int index] { get; }
 
 | Parameter | Description |
 | --- | --- |
-| index |  |
+| index | The zero-based index. |
 
-### Return Value
+### Property Value
 
 The SmartArt shape
 

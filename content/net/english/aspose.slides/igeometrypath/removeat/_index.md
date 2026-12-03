@@ -17,7 +17,7 @@ public void RemoveAt(int index)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | Int32 |  |
+| index | Int32 | The zero-based index. |
 
 ### See Also
 

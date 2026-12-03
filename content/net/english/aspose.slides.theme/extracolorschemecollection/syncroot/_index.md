@@ -11,8 +11,6 @@ url: /aspose.slides.theme/extracolorschemecollection/syncroot/
 
 Returns an object that can be used to synchronize access to the collection. Read-only Object.
 
-Returns a synchronization root. Read-only Object.
-
 ```csharp
 public object SyncRoot { get; }
 ```

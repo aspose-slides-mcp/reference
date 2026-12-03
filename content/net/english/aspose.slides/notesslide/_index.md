@@ -3,7 +3,7 @@ title: NotesSlide
 second_title: Aspose.Sildes for .NET API Reference
 description: Represents a notes slide in a presentation.
 type: docs
-weight: 9160
+weight: 9250
 url: /aspose.slides/notesslide/
 ---
 

@@ -17,9 +17,9 @@ public IMotionCmdPath this[int index] { get; }
 
 | Parameter | Description |
 | --- | --- |
-| index |  |
+| index | The zero-based index. |
 
-### Return Value
+### Property Value
 
 Command at specified index [`IMotionCmdPath`](../../imotioncmdpath)
 

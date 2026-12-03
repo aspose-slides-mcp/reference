@@ -15,6 +15,10 @@ Allows to get base IGraphicalObject interface. Read-only [`IGraphicalObject`](..
 public IGraphicalObject AsIGraphicalObject { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IGraphicalObject](../../igraphicalobject)

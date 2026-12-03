@@ -15,6 +15,10 @@ Returns a string representation of the cached value.
 public override string ToString()
 ```
 
+### Return Value
+
+The string value.
+
 ### See Also
 
 * class [CachedChartValue](../../cachedchartvalue)

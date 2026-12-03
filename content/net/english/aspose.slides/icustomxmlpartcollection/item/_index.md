@@ -19,7 +19,7 @@ public ICustomXmlPart this[int index] { get; }
 | --- | --- |
 | index | The zero-based index of the element to get. |
 
-### Return Value
+### Property Value
 
 The element at the specified index.
 

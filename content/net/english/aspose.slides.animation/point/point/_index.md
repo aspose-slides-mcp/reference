@@ -33,9 +33,9 @@ public Point(float time, object value, string formula)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| time | Single |  |
-| value | Object |  |
-| formula | String |  |
+| time | Single | The time. |
+| value | Object | The value. |
+| formula | String | The formula. |
 
 ### See Also
 

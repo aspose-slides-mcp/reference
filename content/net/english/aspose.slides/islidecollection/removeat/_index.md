@@ -23,7 +23,7 @@ public void RemoveAt(int index)
 
 | exception | condition |
 | --- | --- |
-| ArgumentOutOfRangeException |  |
+| ArgumentOutOfRangeException | Thrown when the index is out of range. |
 
 ### See Also
 

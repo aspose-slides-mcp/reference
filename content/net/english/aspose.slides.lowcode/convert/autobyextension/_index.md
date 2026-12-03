@@ -24,7 +24,7 @@ public static void AutoByExtension(string presPath, string outPath)
 
 | exception | condition |
 | --- | --- |
-| ArgumentOutOfRangeException |  |
+| ArgumentOutOfRangeException | Thrown when the index is out of range. |
 
 ### Examples
 

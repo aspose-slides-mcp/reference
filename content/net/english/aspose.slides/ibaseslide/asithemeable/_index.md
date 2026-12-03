@@ -15,6 +15,10 @@ Allows to get base IThemeable interface. Read-only [`IThemeable`](../../../aspos
 public IThemeable AsIThemeable { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IThemeable](../../../aspose.slides.theme/ithemeable)

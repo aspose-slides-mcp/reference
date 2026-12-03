@@ -15,6 +15,10 @@ Allows to get base IOverridableText interface. Read-only [`IOverridableText`](..
 public IOverridableText AsIOverridableText { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IOverridableText](../../ioverridabletext)

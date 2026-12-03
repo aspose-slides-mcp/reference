@@ -3,7 +3,7 @@ title: Aspose.Slides.SmartArt
 second_title: Aspose.Sildes for .NET API Reference
 description: Contains classes for work with SmartArt objects
 type: docs
-weight: 160
+weight: 170
 url: /aspose.slides.smartart/
 ---
 

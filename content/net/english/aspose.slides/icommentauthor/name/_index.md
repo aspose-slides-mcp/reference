@@ -1,7 +1,7 @@
 ---
 title: Name
 second_title: Aspose.Sildes for .NET API Reference
-description: Returns or sets the authors name. Read/write String.
+description: Gets or sets the authors name. Read/write String.
 type: docs
 weight: 30
 url: /aspose.slides/icommentauthor/name/
@@ -9,11 +9,17 @@ url: /aspose.slides/icommentauthor/name/
 
 ## ICommentAuthor.Name property
 
-Returns or sets the author's name. Read/write String.
+Gets or sets the author's name. Read/write String.
 
 ```csharp
 public string Name { get; set; }
 ```
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| [PptxEditException](../../pptxeditexception) | Thrown when an author with the supplied name and the current initials already exists in the collection. |
 
 ### See Also
 

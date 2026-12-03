@@ -15,6 +15,10 @@ Adds the new reference to references collection
 public void Add(IVbaReference value)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | IVbaReference | The value. |
+
 ### See Also
 
 * interface [IVbaReference](../../ivbareference)

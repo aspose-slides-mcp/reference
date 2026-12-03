@@ -15,6 +15,14 @@ Return true if chartType is one of Scatter subtypes. Subtypes set corresponds to
 public static bool IsChartTypeScatter(ChartType chartType)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| chartType | ChartType | The chart type. |
+
+### Return Value
+
+`true` if the condition is met; otherwise, `false`.
+
 ### See Also
 
 * enum [ChartType](../../charttype)

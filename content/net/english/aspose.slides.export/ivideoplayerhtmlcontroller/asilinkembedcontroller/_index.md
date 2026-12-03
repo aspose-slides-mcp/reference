@@ -15,6 +15,10 @@ Allows to get base ILinkEmbedController interface. Read-only [`ILinkEmbedControl
 public ILinkEmbedController AsILinkEmbedController { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [ILinkEmbedController](../../ilinkembedcontroller)

@@ -15,6 +15,14 @@ Return true if chartType is one of Stock subtypes. Subtypes set corresponds to t
 public static bool IsChartTypeStock(ChartType chartType)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| chartType | ChartType | The chart type. |
+
+### Return Value
+
+`true` if the condition is met; otherwise, `false`.
+
 ### See Also
 
 * enum [ChartType](../../charttype)

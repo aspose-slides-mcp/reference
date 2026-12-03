@@ -3,7 +3,7 @@ title: ITheme
 second_title: Aspose.Sildes for .NET API Reference
 description: Represents a theme.
 type: docs
-weight: 11390
+weight: 11480
 url: /aspose.slides.theme/itheme/
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: ApplyImageTransparent
 second_title: Aspose.Sildes for .NET API Reference
-description: Applies the specified transparent color to an image if true.
+description: Gets or sets whether to replace the RGB components of fully transparent image pixels with those of ImageTransparentColoraspose.slides.export/ipdfoptions/imagetransparentcolor to adjust rendering quality during image processing. The alpha channel is preserved.
 type: docs
 weight: 30
 url: /aspose.slides.export/ipdfoptions/applyimagetransparent/
@@ -9,7 +9,7 @@ url: /aspose.slides.export/ipdfoptions/applyimagetransparent/
 
 ## IPdfOptions.ApplyImageTransparent property
 
-Applies the specified transparent color to an image if `true`.
+Gets or sets whether to replace the RGB components of fully transparent image pixels with those of [`ImageTransparentColor`](../imagetransparentcolor) to adjust rendering quality during image processing. The alpha channel is preserved.
 
 ```csharp
 public bool ApplyImageTransparent { get; set; }

@@ -16,6 +16,12 @@ public MathLeftSubSuperscriptElement(IMathElement baseArg, IMathElement subScrip
     IMathElement superScript)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| baseArg | IMathElement | The base argument. |
+| subScript | IMathElement | The sub script. |
+| superScript | IMathElement | The super script. |
+
 ### Examples
 
 Example:

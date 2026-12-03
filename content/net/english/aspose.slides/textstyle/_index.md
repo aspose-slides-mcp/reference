@@ -3,7 +3,7 @@ title: TextStyle
 second_title: Aspose.Sildes for .NET API Reference
 description: This class contains the text style formatting properties.
 type: docs
-weight: 11020
+weight: 11110
 url: /aspose.slides/textstyle/
 ---
 

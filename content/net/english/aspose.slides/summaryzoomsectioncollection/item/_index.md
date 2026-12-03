@@ -15,6 +15,10 @@ Gets the element at the specified index. Read-only [`ISummaryZoomSection`](../..
 public ISummaryZoomSection this[int index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### Examples
 
 The example demonstrates getting Summary Zoom Section element by index:

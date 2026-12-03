@@ -40,6 +40,10 @@ Initializes a new instance of the MathParagraph class.
 public MathParagraph(IMathBlock mathBlock)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| mathBlock | IMathBlock | The math block. |
+
 ### Examples
 
 Example:
