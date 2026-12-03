@@ -15,6 +15,10 @@ Returns the row at the specified index. Read-only [`Row`](../../row).
 public IRow this[int index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### See Also
 
 * interface [IRow](../../irow)

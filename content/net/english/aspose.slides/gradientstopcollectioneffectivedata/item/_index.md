@@ -15,6 +15,10 @@ Returns the gradient stop by index.
 public IGradientStopEffectiveData this[int index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### See Also
 
 * interface [IGradientStopEffectiveData](../../igradientstopeffectivedata)

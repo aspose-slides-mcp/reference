@@ -15,6 +15,10 @@ Allows to get base IComment interface. Read-only [`IComment`](../../icomment).
 public IComment AsIComment { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IComment](../../icomment)

@@ -1,13 +1,15 @@
 ---
 title: HandleRepeatedSpaces
 second_title: Aspose.Sildes for .NET API Reference
-description: 
+description: Specifies how repeated regular space characters should be handled during Markdown export. This property defines whether consecutive spaces are - preserved as regular space characters - alternated between regular spaces and non-breaking space entities nbsp - or fully replaced after the first with nbsp to preserve visual alignment in Markdown output. The default value is AlternateSpacesToNbsp.
 type: docs
 weight: 50
 url: /aspose.slides.export/markdownsaveoptions/handlerepeatedspaces/
 ---
 
 ## MarkdownSaveOptions.HandleRepeatedSpaces property
+
+Specifies how repeated regular space characters should be handled during Markdown export. This property defines whether consecutive spaces are: - preserved as regular space characters, - alternated between regular spaces and non-breaking space entities (`&nbsp;`), - or fully replaced (after the first) with `&nbsp;` to preserve visual alignment in Markdown output. The default value is AlternateSpacesToNbsp.
 
 ```csharp
 public HandleRepeatedSpaces HandleRepeatedSpaces { get; set; }

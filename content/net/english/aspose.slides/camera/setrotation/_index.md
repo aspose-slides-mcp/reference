@@ -15,6 +15,12 @@ A rotation is defined through the use of a latitude coordinate, a longitude coor
 public void SetRotation(float latitude, float longitude, float revolution)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| latitude | Single | The latitude. |
+| longitude | Single | The longitude. |
+| revolution | Single | The revolution. |
+
 ### See Also
 
 * class [Camera](../../camera)

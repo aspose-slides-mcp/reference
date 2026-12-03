@@ -15,6 +15,10 @@ Allows to get base IMathBlockCollection interface [`IMathBlockCollection`](../..
 public IMathBlockCollection AsIMathBlockCollection { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IMathBlockCollection](../../imathblockcollection)

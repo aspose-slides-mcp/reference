@@ -3,7 +3,7 @@ title: MasterLayoutSlideCollection
 second_title: Aspose.Sildes for .NET API Reference
 description: Represents a collections of all layout slides of defined master slide. Extends LayoutSlideCollection class with methods for adding/inserting/removing/cloning/reordering layout slides in context of the individual collections of masters layout slides.
 type: docs
-weight: 8020
+weight: 8110
 url: /aspose.slides/masterlayoutslidecollection/
 ---
 
@@ -32,7 +32,7 @@ public sealed class MasterLayoutSlideCollection : LayoutSlideCollection,
 | [Add](../../aspose.slides/masterlayoutslidecollection/add)(SlideLayoutType, string) | Adds a new layout slide to the end of the collection. |
 | [AddClone](../../aspose.slides/masterlayoutslidecollection/addclone)(ILayoutSlide) | Adds a copy of a specified layout slide to the end of the collection. |
 | [CopyTo](../../aspose.slides/layoutslidecollection/copyto)(Array, int) | Copies all elements from the collection to the specified array. |
-| [GetByType](../../aspose.slides/layoutslidecollection/getbytype)(SlideLayoutType) | Returns the first layout slide of specified type. A type of layout slide to find.[`LayoutSlide`](../layoutslide) with specified type or null if no layouts found. |
+| [GetByType](../../aspose.slides/layoutslidecollection/getbytype)(SlideLayoutType) | Returns the first layout slide of specified type. |
 | [GetEnumerator](../../aspose.slides/layoutslidecollection/getenumerator)() | Returns an enumerator that iterates through the collection. |
 | [Insert](../../aspose.slides/masterlayoutslidecollection/insert)(int, SlideLayoutType, string) | Inserts a new layout slide to specified position of the collection. |
 | [InsertClone](../../aspose.slides/masterlayoutslidecollection/insertclone)(int, ILayoutSlide) | Inserts a copy of a specified layout slide to specified position of the collection. |

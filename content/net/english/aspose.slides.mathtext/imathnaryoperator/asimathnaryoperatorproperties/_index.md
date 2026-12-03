@@ -15,6 +15,10 @@ Allows to get base IMathNaryOperatorProperties interface [`IMathNaryOperatorProp
 public IMathNaryOperatorProperties AsIMathNaryOperatorProperties { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IMathNaryOperatorProperties](../../imathnaryoperatorproperties)

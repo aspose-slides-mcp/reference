@@ -30,11 +30,16 @@ Array of [`Slide`](../../slide)
 
 ## ToArray(int, int) {#toarray_1}
 
-Creates and returns an array with all slides from the specified range in it. An index of a first slide to add.A number of slides to add.
+Creates and returns an array with all slides from the specified range in it.
 
 ```csharp
 public ISlide[] ToArray(int startIndex, int count)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| startIndex | Int32 | An index of a first slide to add. |
+| count | Int32 | A number of slides to add. |
 
 ### Return Value
 

@@ -3,7 +3,7 @@ title: IMathRightSubSuperscriptElementFactory
 second_title: Aspose.Sildes for .NET API Reference
 description: Allows to create IMathRightSubSuperscriptElementFactory
 type: docs
-weight: 8480
+weight: 8570
 url: /aspose.slides.mathtext/imathrightsubsuperscriptelementfactory/
 ---
 

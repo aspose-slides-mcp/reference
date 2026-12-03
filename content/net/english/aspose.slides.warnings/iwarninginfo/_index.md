@@ -3,7 +3,7 @@ title: IWarningInfo
 second_title: Aspose.Sildes for .NET API Reference
 description: Represents a base interface for all warnings.
 type: docs
-weight: 11830
+weight: 11920
 url: /aspose.slides.warnings/iwarninginfo/
 ---
 

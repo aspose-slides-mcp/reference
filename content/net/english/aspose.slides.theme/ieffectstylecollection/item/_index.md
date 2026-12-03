@@ -19,7 +19,7 @@ public IEffectStyle this[int index] { get; }
 | --- | --- |
 | index | Position of element. |
 
-### Return Value
+### Property Value
 
 Element at specified position.
 

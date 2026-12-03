@@ -52,7 +52,7 @@ public sealed class EffectFormat : PVIObject, IEffectFormat
 | override [Equals](../../aspose.slides/pviobject/equals)(object) | Compares with specified object. |
 | [GetEffective](../../aspose.slides/effectformat/geteffective)() | Gets effective effect formatting data with the inheritance applied. |
 | override [GetHashCode](../../aspose.slides/pviobject/gethashcode)() | Returns hash code. |
-| [SetBlurEffect](../../aspose.slides/effectformat/setblureffect)(double, bool) | Sets blur effect. |
+| [SetBlurEffect](../../aspose.slides/effectformat/setblureffect)(double, bool) | Sets the blur effect. The radius must be finite and non-negative. The maximum radius is approximately 169,093.2 points (2,147,483,647 EMUs). |
 
 ### See Also
 

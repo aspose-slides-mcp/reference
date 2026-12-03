@@ -3,7 +3,7 @@ title: IMathNaryOperatorFactory
 second_title: Aspose.Sildes for .NET API Reference
 description: Allows to create IMathNaryOperator
 type: docs
-weight: 8390
+weight: 8480
 url: /aspose.slides.mathtext/imathnaryoperatorfactory/
 ---
 

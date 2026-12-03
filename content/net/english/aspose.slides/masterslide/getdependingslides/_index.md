@@ -15,6 +15,10 @@ Returns an array with all slides, which depend on this master slide.
 public ISlide[] GetDependingSlides()
 ```
 
+### Return Value
+
+An array of slide items.
+
 ### See Also
 
 * interface [ISlide](../../islide)

@@ -15,6 +15,11 @@ Initializes a new instance of the MathSubscriptElement class.
 public MathSubscriptElement(IMathElement baseArg, IMathElement subScript)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| baseArg | IMathElement | The base argument. |
+| subScript | IMathElement | The sub script. |
+
 ### Examples
 
 Example:

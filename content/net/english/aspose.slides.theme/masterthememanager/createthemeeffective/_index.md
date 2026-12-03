@@ -15,6 +15,10 @@ Returns the theme object.
 public IThemeEffectiveData CreateThemeEffective()
 ```
 
+### Return Value
+
+The created theme effective.
+
 ### See Also
 
 * interface [IThemeEffectiveData](../../ithemeeffectivedata)

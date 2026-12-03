@@ -15,6 +15,10 @@ Allows to get base IDisposable interface. Read-only IDisposable.
 public IDisposable AsIDisposable { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IStreamWrapper](../../istreamwrapper)

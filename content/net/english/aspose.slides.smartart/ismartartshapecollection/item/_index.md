@@ -1,7 +1,7 @@
 ---
 title: Item
 second_title: Aspose.Sildes for .NET API Reference
-description: Gets the element at the specified index. Read-only ISmartArtShapeaspose.slides.smartart/ismartartshape. Zero-based index of the element
+description: Gets the element at the specified index. Read-only ISmartArtShapeaspose.slides.smartart/ismartartshape.
 type: docs
 weight: 10
 url: /aspose.slides.smartart/ismartartshapecollection/item/
@@ -9,11 +9,15 @@ url: /aspose.slides.smartart/ismartartshapecollection/item/
 
 ## ISmartArtShapeCollection indexer
 
-Gets the element at the specified index. Read-only [`ISmartArtShape`](../../ismartartshape). Zero-based index of the element
+Gets the element at the specified index. Read-only [`ISmartArtShape`](../../ismartartshape).
 
 ```csharp
 public ISmartArtShape this[int index] { get; }
 ```
+
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index of the element. |
 
 ### See Also
 

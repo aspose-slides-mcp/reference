@@ -20,6 +20,10 @@ public delegate string GetOutPathCallback(Slide slide, int index);
 | slide | Slide | Current iterated slide |
 | index | Int32 | Index of the current slide |
 
+### Return Value
+
+The out path callback.
+
 ### See Also
 
 * class [Slide](../../aspose.slides/slide)

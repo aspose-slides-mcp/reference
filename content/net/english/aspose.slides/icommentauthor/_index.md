@@ -20,8 +20,8 @@ public interface ICommentAuthor
 | Name | Description |
 | --- | --- |
 | [Comments](../../aspose.slides/icommentauthor/comments) { get; } | Returns the collection of comments made by this author. Read-only [`ICommentCollection`](../icommentcollection). |
-| [Initials](../../aspose.slides/icommentauthor/initials) { get; set; } | Returns or sets the authors initials. Read/write String. |
-| [Name](../../aspose.slides/icommentauthor/name) { get; set; } | Returns or sets the author's name. Read/write String. |
+| [Initials](../../aspose.slides/icommentauthor/initials) { get; set; } | Gets or sets the author's initials. Read/write String. |
+| [Name](../../aspose.slides/icommentauthor/name) { get; set; } | Gets or sets the author's name. Read/write String. |
 
 ## Methods
 

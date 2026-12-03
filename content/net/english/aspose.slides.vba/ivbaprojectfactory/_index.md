@@ -3,7 +3,7 @@ title: IVbaProjectFactory
 second_title: Aspose.Sildes for .NET API Reference
 description: Allows to create VBA project via COM interface
 type: docs
-weight: 11580
+weight: 11670
 url: /aspose.slides.vba/ivbaprojectfactory/
 ---
 

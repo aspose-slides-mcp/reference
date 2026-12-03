@@ -20,6 +20,10 @@ public static HtmlFormatter CreateSlideShowFormatter(string css, bool showSlideT
 | css | String | Specifies URL of CCS file used. |
 | showSlideTitle | Boolean | Add slide title if there is one above slide image. |
 
+### Return Value
+
+The created slide show formatter.
+
 ### See Also
 
 * class [HtmlFormatter](../../htmlformatter)

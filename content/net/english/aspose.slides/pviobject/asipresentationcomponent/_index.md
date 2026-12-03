@@ -15,6 +15,10 @@ Allows to get base IPresentationComponent interface. Read-only [`IPresentationCo
 public IPresentationComponent AsIPresentationComponent { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IPresentationComponent](../../ipresentationcomponent)

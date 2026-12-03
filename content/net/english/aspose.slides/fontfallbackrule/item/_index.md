@@ -15,6 +15,10 @@ Gets the font name at the specified index. Read-only [`IFontFallBackRule`](../..
 public string this[int index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### See Also
 
 * class [FontFallBackRule](../../fontfallbackrule)

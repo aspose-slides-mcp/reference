@@ -15,6 +15,10 @@ Get children elements
 public IMathElement[] GetChildren()
 ```
 
+### Return Value
+
+An array of math element items.
+
 ### See Also
 
 * interface [IMathElement](../../imathelement)

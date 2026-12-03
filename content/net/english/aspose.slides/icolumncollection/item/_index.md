@@ -15,6 +15,10 @@ Returns the column at the specified index. Read-only [`IColumn`](../../icolumn).
 public IColumn this[int index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### See Also
 
 * interface [IColumn](../../icolumn)

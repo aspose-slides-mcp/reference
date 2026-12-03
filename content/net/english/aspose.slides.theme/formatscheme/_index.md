@@ -3,7 +3,7 @@ title: FormatScheme
 second_title: Aspose.Sildes for .NET API Reference
 description: Stores theme-defined formats for the shapes.
 type: docs
-weight: 11160
+weight: 11250
 url: /aspose.slides.theme/formatscheme/
 ---
 

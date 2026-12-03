@@ -62,9 +62,9 @@ public Hyperlink(Hyperlink source, string targetFrame, string tooltip, bool hist
 | source | Hyperlink | Source hyperlink |
 | targetFrame | String | Target frame |
 | tooltip | String | Tooltip text |
-| history | Boolean |  |
-| stopSoundsOnClick | Boolean |  |
-| highlightClick | Boolean |  |
+| history | Boolean | A value indicating whether the history flag is set. |
+| stopSoundsOnClick | Boolean | A value indicating whether the stop sounds on click flag is set. |
+| highlightClick | Boolean | A value indicating whether the highlight click flag is set. |
 
 ### See Also
 

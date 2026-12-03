@@ -15,6 +15,10 @@ Get coordinates of rect that bounds paragraph. The rect includes all the lines o
 public RectangleF GetRect()
 ```
 
+### Return Value
+
+The rect.
+
 ### See Also
 
 * class [Paragraph](../../paragraph)

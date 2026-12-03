@@ -15,6 +15,10 @@ Returns the fonts embedded in the presentation
 public IFontData[] GetEmbeddedFonts()
 ```
 
+### Return Value
+
+An array of font data items.
+
 ### See Also
 
 * interface [IFontData](../../ifontdata)

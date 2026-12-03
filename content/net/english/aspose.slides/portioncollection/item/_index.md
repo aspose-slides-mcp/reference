@@ -15,6 +15,10 @@ Gets the element at the specified index.
 public IPortion this[int index] { get; set; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### See Also
 
 * interface [IPortion](../../iportion)

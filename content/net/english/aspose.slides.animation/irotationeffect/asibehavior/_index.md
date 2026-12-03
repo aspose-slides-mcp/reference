@@ -15,6 +15,10 @@ Allows to get base IBehavior interface. Read-only [`IBehavior`](../../ibehavior)
 public IBehavior AsIBehavior { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IBehavior](../../ibehavior)

@@ -15,6 +15,15 @@ Creates FileStream with the specified path and creation mode.
 public IStreamWrapper CreateFileStreamWrapper(string fileName, FileMode fileMode)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fileName | String | The file name. |
+| fileMode | FileMode | The file mode. |
+
+### Return Value
+
+The created file stream wrapper.
+
 ### See Also
 
 * interface [IStreamWrapper](../../istreamwrapper)
@@ -32,6 +41,16 @@ Creates FileStream with the specified path, creation mode, and read/write permis
 public IStreamWrapper CreateFileStreamWrapper(string fileName, FileMode fileMode, 
     FileAccess fileAccess)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fileName | String | The file name. |
+| fileMode | FileMode | The file mode. |
+| fileAccess | FileAccess | The file access. |
+
+### Return Value
+
+The created file stream wrapper.
 
 ### See Also
 

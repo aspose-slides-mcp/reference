@@ -3,7 +3,7 @@ title: TransitionInOutDirectionType
 second_title: Aspose.Sildes for .NET API Reference
 description: Represent in or out direction transition types.
 type: docs
-weight: 10390
+weight: 10480
 url: /aspose.slides.slideshow/transitioninoutdirectiontype/
 ---
 
@@ -19,8 +19,8 @@ public enum TransitionInOutDirectionType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| In | `0` |  |
-| Out | `1` |  |
+| In | `0` | In transition out direction type. |
+| Out | `1` | Out transition in direction type. |
 
 ### See Also
 

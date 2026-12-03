@@ -15,6 +15,10 @@ Returns string value data. Return null if DataSourceType is false and no string 
 public override string ToString()
 ```
 
+### Return Value
+
+The string value.
+
 ### See Also
 
 * class [StringChartValue](../../stringchartvalue)

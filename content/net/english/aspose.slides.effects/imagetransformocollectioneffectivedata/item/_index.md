@@ -17,7 +17,11 @@ public IEffectEffectiveData this[int index] { get; }
 
 | Parameter | Description |
 | --- | --- |
-| index |  |
+| index | The zero-based index. |
+
+### Property Value
+
+The element at the specified index.
 
 ### See Also
 

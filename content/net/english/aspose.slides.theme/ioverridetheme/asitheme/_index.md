@@ -15,6 +15,10 @@ Allows to get base ITheme interface. Read-only [`ITheme`](../../itheme).
 public ITheme AsITheme { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [ITheme](../../itheme)

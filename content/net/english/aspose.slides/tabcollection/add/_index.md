@@ -15,6 +15,11 @@ Adds a Tab to the collection.
 public ITab Add(double position, TabAlignment align)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| position | Double | The position. |
+| align | TabAlignment | The align. |
+
 ### Return Value
 
 Added tab.

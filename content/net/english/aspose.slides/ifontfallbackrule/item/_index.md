@@ -15,6 +15,10 @@ Gets the font name at the specified index.
 public string this[int index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### See Also
 
 * interface [IFontFallBackRule](../../ifontfallbackrule)

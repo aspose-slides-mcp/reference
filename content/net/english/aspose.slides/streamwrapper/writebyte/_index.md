@@ -17,7 +17,7 @@ public void WriteByte(byte value)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Byte |  |
+| value | Byte | The value. |
 
 ### See Also
 

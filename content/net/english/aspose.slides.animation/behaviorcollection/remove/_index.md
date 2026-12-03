@@ -19,6 +19,10 @@ public bool Remove(IBehavior item)
 | --- | --- | --- |
 | item | IBehavior | Behavior to remove. |
 
+### Return Value
+
+`true` if the item was removed; otherwise, `false`.
+
 ### See Also
 
 * interface [IBehavior](../../ibehavior)

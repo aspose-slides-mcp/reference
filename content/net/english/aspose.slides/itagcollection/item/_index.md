@@ -19,7 +19,7 @@ public string this[string name] { get; set; }
 | --- | --- |
 | name | Key of a tag. |
 
-### Return Value
+### Property Value
 
 Value of a tag.
 

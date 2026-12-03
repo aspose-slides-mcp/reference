@@ -3,7 +3,7 @@ title: TextStrikethroughType
 second_title: Aspose.Sildes for .NET API Reference
 description: Represents the type of text strikethrough.
 type: docs
-weight: 11010
+weight: 11100
 url: /aspose.slides/textstrikethroughtype/
 ---
 
@@ -19,10 +19,10 @@ public enum TextStrikethroughType : sbyte
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | `-1` |  |
-| None | `0` |  |
-| Single | `1` |  |
-| Double | `2` |  |
+| NotDefined | `-1` | Not Defined text strikethrough type. |
+| None | `0` | None text strikethrough type. |
+| Single | `1` | Single text strikethrough type. |
+| Double | `2` | Double text strikethrough type. |
 
 ### See Also
 

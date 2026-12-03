@@ -20,6 +20,10 @@ public delegate bool MarkdownSvgImageSavingHandler(ISvgImage svgImage, ref strin
 | svgImage | ISvgImage | The SVG image being exported. |
 | link | String& | The Markdown link to use when returning `true`. |
 
+### Return Value
+
+`true` if the condition is met; otherwise, `false`.
+
 ### See Also
 
 * interface [ISvgImage](../../aspose.slides/isvgimage)

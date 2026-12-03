@@ -3,7 +3,7 @@ title: ISmartArtShapeCollection
 second_title: Aspose.Sildes for .NET API Reference
 description: Represents a collection of SmartArt shapes
 type: docs
-weight: 10600
+weight: 10690
 url: /aspose.slides.smartart/ismartartshapecollection/
 ---
 
@@ -19,7 +19,7 @@ public interface ISmartArtShapeCollection : IGenericCollection<ISmartArtShape>
 
 | Name | Description |
 | --- | --- |
-| [Item](../../aspose.slides.smartart/ismartartshapecollection/item) { get; } | Gets the element at the specified index. Read-only [`ISmartArtShape`](../ismartartshape). Zero-based index of the element |
+| [Item](../../aspose.slides.smartart/ismartartshapecollection/item) { get; } | Gets the element at the specified index. Read-only [`ISmartArtShape`](../ismartartshape). |
 
 ### See Also
 

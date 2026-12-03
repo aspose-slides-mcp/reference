@@ -15,6 +15,10 @@ Reads a byte from the stream and advances the position within the stream by one 
 public int ReadByte()
 ```
 
+### Return Value
+
+The integer value.
+
 ### See Also
 
 * class [StreamWrapper](../../streamwrapper)

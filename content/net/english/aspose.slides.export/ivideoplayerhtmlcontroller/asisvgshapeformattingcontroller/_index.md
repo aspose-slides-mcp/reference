@@ -15,6 +15,10 @@ Allows to get base ISvgShapeFormattingController interface. Read-only [`ISvgShap
 public ISvgShapeFormattingController AsISvgShapeFormattingController { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [ISvgShapeFormattingController](../../isvgshapeformattingcontroller)

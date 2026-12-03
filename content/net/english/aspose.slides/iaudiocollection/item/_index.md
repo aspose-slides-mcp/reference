@@ -15,6 +15,10 @@ Gets the element at the specified index. Read-only [`IAudio`](../../iaudio).
 public IAudio this[int index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### See Also
 
 * interface [IAudio](../../iaudio)

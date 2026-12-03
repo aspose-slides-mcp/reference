@@ -15,6 +15,10 @@ Allows to get base IEnumerable interface. Read-only IEnumerable.
 public IEnumerable AsIEnumerable { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [ISequence](../../isequence)

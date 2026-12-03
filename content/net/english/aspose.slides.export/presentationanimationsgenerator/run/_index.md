@@ -15,6 +15,10 @@ Run the animation events generation for each slide.
 public void Run(IEnumerable<ISlide> slides)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| slides | IEnumerable`1 | The slides. |
+
 ### Examples
 
 ```csharp
@@ -55,6 +59,12 @@ Run the animation events generation for each slide.
 ```csharp
 public void Run(IEnumerable<ISlide> slides, int fps, FrameTickHandler onFrame)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| slides | IEnumerable`1 | The slides. |
+| fps | Int32 | The fps. |
+| onFrame | FrameTickHandler | The on frame. |
 
 ### Examples
 

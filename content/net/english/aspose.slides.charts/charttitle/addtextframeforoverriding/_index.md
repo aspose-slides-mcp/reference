@@ -19,6 +19,10 @@ public ITextFrame AddTextFrameForOverriding(string text)
 | --- | --- | --- |
 | text | String | Text for a new TextFrameForOverriding. |
 
+### Return Value
+
+The added text frame for overriding.
+
 ### See Also
 
 * interface [ITextFrame](../../../aspose.slides/itextframe)

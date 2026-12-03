@@ -15,10 +15,11 @@ Callback that will be invoked for each [`Shape`](../foreach/shape) in the [`Pres
 public delegate void ForEachShapeCallback(Shape shape, BaseSlide slide, int index);
 ```
 
-| Parameter | Description |
-| --- | --- |
-| slide |  |
-| index |  |
+| Parameter | Type | Description |
+| --- | --- | --- |
+| slide | Shape | The slide. |
+| index | BaseSlide | The zero-based index. |
+| shape | Int32 | The shape. |
 
 ### See Also
 

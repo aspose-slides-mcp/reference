@@ -15,6 +15,10 @@ Allows to get base IHtmlFormattingController interface. Read-only [`IHtmlFormatt
 public IHtmlFormattingController AsIHtmlFormattingController { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IHtmlFormattingController](../../ihtmlformattingcontroller)

@@ -15,6 +15,10 @@ Returns the signature by index.
 public IDigitalSignature this[int index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### See Also
 
 * interface [IDigitalSignature](../../idigitalsignature)

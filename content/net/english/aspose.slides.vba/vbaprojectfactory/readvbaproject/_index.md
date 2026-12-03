@@ -15,6 +15,10 @@ Reads VBA project from OLE container.
 public IVbaProject ReadVbaProject(byte[] data)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| data | Byte[] | The data. |
+
 ### Return Value
 
 Read VBA project

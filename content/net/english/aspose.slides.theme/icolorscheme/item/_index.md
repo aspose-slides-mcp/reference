@@ -15,6 +15,10 @@ Gets the element at the specified index. Read-only [`IColorFormat`](../../../asp
 public IColorFormat this[ColorSchemeIndex index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### See Also
 
 * interface [IColorFormat](../../../aspose.slides/icolorformat)

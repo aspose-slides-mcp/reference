@@ -3,7 +3,7 @@ title: TextCapType
 second_title: Aspose.Sildes for .NET API Reference
 description: Represents the type of text capitalisation.
 type: docs
-weight: 10950
+weight: 11040
 url: /aspose.slides/textcaptype/
 ---
 
@@ -19,10 +19,10 @@ public enum TextCapType : sbyte
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | `-1` |  |
-| None | `0` |  |
-| Small | `1` |  |
-| All | `2` |  |
+| NotDefined | `-1` | Not Defined text cap type. |
+| None | `0` | None text cap type. |
+| Small | `1` | Small text cap type. |
+| All | `2` | All text cap type. |
 
 ### See Also
 

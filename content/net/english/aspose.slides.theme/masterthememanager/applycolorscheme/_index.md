@@ -17,7 +17,7 @@ public void ApplyColorScheme(IExtraColorScheme scheme)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| scheme | IExtraColorScheme |  |
+| scheme | IExtraColorScheme | The scheme. |
 
 ### See Also
 

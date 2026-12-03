@@ -15,6 +15,14 @@ Returns array of effects for the specified shape.
 public IEffect[] GetEffectsByShape(IShape shape)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| shape | IShape | The shape. |
+
+### Return Value
+
+An array of effect items.
+
 ### See Also
 
 * interface [IEffect](../../ieffect)

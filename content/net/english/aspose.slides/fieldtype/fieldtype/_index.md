@@ -15,6 +15,10 @@ Initializes a new instance of FieldType class.
 public FieldType(string str)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| str | String | The str. |
+
 ### See Also
 
 * class [FieldType](../../fieldtype)

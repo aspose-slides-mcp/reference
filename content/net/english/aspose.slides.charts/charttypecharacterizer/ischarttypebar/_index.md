@@ -15,6 +15,14 @@ Return true if chartType is one of Bar subtypes. Subtypes set corresponds to the
 public static bool IsChartTypeBar(ChartType chartType)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| chartType | ChartType | The chart type. |
+
+### Return Value
+
+`true` if the condition is met; otherwise, `false`.
+
 ### See Also
 
 * enum [ChartType](../../charttype)

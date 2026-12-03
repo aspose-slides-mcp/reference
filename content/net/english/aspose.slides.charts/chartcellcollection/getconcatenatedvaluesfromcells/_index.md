@@ -15,6 +15,10 @@ Concatenation string from all cells string values.
 public string GetConcatenatedValuesFromCells()
 ```
 
+### Return Value
+
+The concatenated values from cells.
+
 ### See Also
 
 * class [ChartCellCollection](../../chartcellcollection)

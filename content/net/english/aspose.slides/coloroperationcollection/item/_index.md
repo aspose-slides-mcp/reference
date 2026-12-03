@@ -15,6 +15,10 @@ Returns or sets the operation at the specified index. Read/write [`ColorOperatio
 public IColorOperation this[int index] { get; set; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### See Also
 
 * interface [IColorOperation](../../icoloroperation)

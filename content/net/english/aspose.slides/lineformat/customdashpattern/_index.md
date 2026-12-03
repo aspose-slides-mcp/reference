@@ -1,7 +1,7 @@
 ---
 title: CustomDashPattern
 second_title: Aspose.Sildes for .NET API Reference
-description: Returns or sets the custom dash pattern. Read/write Single.
+description: Returns or sets the custom dash pattern. Each element represents the length of a dash or gap as a multiple of the line width. For example 0.5 represents 50 of the line width and 1.0 represents 100. The maximum supported value for each element is approximately 21474.84 times the line width. Read/write Single.
 type: docs
 weight: 60
 url: /aspose.slides/lineformat/customdashpattern/
@@ -9,11 +9,17 @@ url: /aspose.slides/lineformat/customdashpattern/
 
 ## LineFormat.CustomDashPattern property
 
-Returns or sets the custom dash pattern. Read/write Single[].
+Returns or sets the custom dash pattern. Each element represents the length of a dash or gap as a multiple of the line width. For example, 0.5 represents 50% of the line width, and 1.0 represents 100%. The maximum supported value for each element is approximately 21,474.84 times the line width. Read/write Single[].
 
 ```csharp
 public float[] CustomDashPattern { get; set; }
 ```
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| ArgumentOutOfRangeException | An element of the assigned array is negative or non-finite, or its value exceeds MaxValue after conversion to thousandths of a percent. |
 
 ### See Also
 

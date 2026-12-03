@@ -15,6 +15,10 @@ Allows to get base IBaseChartValue interface. Read-only [`IBaseChartValue`](../.
 public IBaseChartValue AsIBaseChartValue { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IBaseChartValue](../../ibasechartvalue)

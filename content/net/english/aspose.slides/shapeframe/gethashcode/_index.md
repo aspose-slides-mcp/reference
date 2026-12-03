@@ -15,6 +15,10 @@ Returns a hash code for this object.
 public override int GetHashCode()
 ```
 
+### Return Value
+
+The hash code for the object.
+
 ### See Also
 
 * class [ShapeFrame](../../shapeframe)

@@ -15,6 +15,10 @@ Allows to get base ISaveOptions interface. Read-only [`ISaveOptions`](../../isav
 public ISaveOptions AsISaveOptions { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [ISaveOptions](../../isaveoptions)

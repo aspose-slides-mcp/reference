@@ -19,6 +19,10 @@ public IHyperlink SetExternalHyperlinkClick(string url)
 | --- | --- | --- |
 | url | String | Hyperlink URL. |
 
+### Return Value
+
+The hyperlink.
+
 ### Examples
 
 The following sample code shows how to add Text Box with Hyperlink.

@@ -15,6 +15,14 @@ Returns count of effects for the specified shape.
 public int GetCount(IShape shape)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| shape | IShape | The shape. |
+
+### Return Value
+
+The number of elements.
+
 ### See Also
 
 * interface [IShape](../../../aspose.slides/ishape)

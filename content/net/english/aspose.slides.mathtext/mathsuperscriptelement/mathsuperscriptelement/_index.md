@@ -15,6 +15,11 @@ Initializes a new instance of the MathSuperscriptElement class.
 public MathSuperscriptElement(IMathElement baseArg, IMathElement superScript)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| baseArg | IMathElement | The base argument. |
+| superScript | IMathElement | The super script. |
+
 ### Examples
 
 Example:

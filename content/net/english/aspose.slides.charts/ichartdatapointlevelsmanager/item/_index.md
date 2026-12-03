@@ -15,6 +15,10 @@ Returns IChartDataPointLevel object for defined level.
 public IChartDataPointLevel this[int level] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| level | The level. |
+
 ### Examples
 
 ```csharp

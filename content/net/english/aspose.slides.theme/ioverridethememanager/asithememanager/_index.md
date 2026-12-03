@@ -15,6 +15,10 @@ Allows to get base IThemeManager interface. Read-only [`IThemeManager`](../../it
 public IThemeManager AsIThemeManager { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IThemeManager](../../ithememanager)

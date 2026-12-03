@@ -15,6 +15,10 @@ Allows to get base IBaseTableFormatEffectiveData interface. Read-only [`IBaseTab
 public IBaseTableFormatEffectiveData AsIBaseTableFormatEffectiveData { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IBaseTableFormatEffectiveData](../../ibasetableformateffectivedata)

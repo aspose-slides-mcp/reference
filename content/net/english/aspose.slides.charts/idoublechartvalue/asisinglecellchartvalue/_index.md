@@ -15,6 +15,10 @@ Allows to get base ISingleCellChartValue interface. Read-only [`ISingleCellChart
 public ISingleCellChartValue AsISingleCellChartValue { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [ISingleCellChartValue](../../isinglecellchartvalue)

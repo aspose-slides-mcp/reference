@@ -15,6 +15,10 @@ Gets an array of sensitivity labels from the custom document properties (Microso
 public ISensitivityLabel[] GetSensitivityLabels()
 ```
 
+### Return Value
+
+An array of sensitivity label items.
+
 ### Examples
 
 The following code shows how to move the sensitivity labels information from the custom document properties to the modern SensitivityLabels collection:

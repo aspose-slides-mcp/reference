@@ -3,7 +3,7 @@ title: TransitionSpeed
 second_title: Aspose.Sildes for .NET API Reference
 description: Represent transition speed types.
 type: docs
-weight: 10460
+weight: 10550
 url: /aspose.slides.slideshow/transitionspeed/
 ---
 
@@ -19,9 +19,9 @@ public enum TransitionSpeed
 
 | Name | Value | Description |
 | --- | --- | --- |
-| Fast | `0` |  |
-| Medium | `1` |  |
-| Slow | `2` |  |
+| Fast | `0` | Fast transition speed. |
+| Medium | `1` | Medium transition speed. |
+| Slow | `2` | Slow transition speed. |
 
 ### See Also
 

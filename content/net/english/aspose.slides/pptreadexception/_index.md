@@ -3,7 +3,7 @@ title: PptReadException
 second_title: Aspose.Sildes for .NET API Reference
 description: Represents an exception which thrown on presentation reading errors.
 type: docs
-weight: 9550
+weight: 9640
 url: /aspose.slides/pptreadexception/
 ---
 

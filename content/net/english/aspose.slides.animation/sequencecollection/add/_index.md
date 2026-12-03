@@ -15,6 +15,14 @@ Add new interactive sequence. Read/write [`Sequence`](../../sequence).
 public ISequence Add(IShape shapeTrigger)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | IShape | The shape trigger. |
+
+### Return Value
+
+The sequence.
+
 ### See Also
 
 * interface [ISequence](../../isequence)

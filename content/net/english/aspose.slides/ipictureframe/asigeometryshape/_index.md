@@ -15,6 +15,10 @@ Allows to get base IGeometryShape interface. Read-only [`IGeometryShape`](../../
 public IGeometryShape AsIGeometryShape { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IGeometryShape](../../igeometryshape)

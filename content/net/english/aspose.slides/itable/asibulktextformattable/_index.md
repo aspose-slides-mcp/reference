@@ -15,6 +15,10 @@ Allows to get base IBulkTextFormattable interface. Read-only [`IBulkTextFormatta
 public IBulkTextFormattable AsIBulkTextFormattable { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IBulkTextFormattable](../../ibulktextformattable)

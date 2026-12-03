@@ -15,6 +15,10 @@ Returns an automatic color of data point based on series index, data point index
 public Color GetAutomaticDataPointColor()
 ```
 
+### Return Value
+
+The automatic data point color.
+
 ### See Also
 
 * class [ChartDataPoint](../../chartdatapoint)

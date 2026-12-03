@@ -22,6 +22,10 @@ public IVideoPlayerHtmlController CreateVideoPlayerHtmlController(string path, s
 | fileName | String | File name. |
 | baseUri | String | Base URI. |
 
+### Return Value
+
+The created video player html controller.
+
 ### See Also
 
 * interface [IVideoPlayerHtmlController](../../ivideoplayerhtmlcontroller)

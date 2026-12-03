@@ -15,6 +15,10 @@ Gets the element at the specified index. Read-only Color.
 public Color this[ColorSchemeIndex index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### See Also
 
 * enum [ColorSchemeIndex](../../../aspose.slides/colorschemeindex)

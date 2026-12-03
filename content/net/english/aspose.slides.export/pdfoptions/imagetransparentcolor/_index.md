@@ -1,7 +1,7 @@
 ---
 title: ImageTransparentColor
 second_title: Aspose.Sildes for .NET API Reference
-description: Gets or sets the image transparent color.
+description: Gets or sets the RGB color assigned to fully transparent pixels when ApplyImageTransparentaspose.slides.export/pdfoptions/applyimagetransparent is enabled.
 type: docs
 weight: 100
 url: /aspose.slides.export/pdfoptions/imagetransparentcolor/
@@ -9,15 +9,11 @@ url: /aspose.slides.export/pdfoptions/imagetransparentcolor/
 
 ## PdfOptions.ImageTransparentColor property
 
-Gets or sets the image transparent color.
+Gets or sets the RGB color assigned to fully transparent pixels when [`ApplyImageTransparent`](../applyimagetransparent) is enabled.
 
 ```csharp
 public Color ImageTransparentColor { get; set; }
 ```
-
-### Property Value
-
-The color of the image transparent.
 
 ### See Also
 

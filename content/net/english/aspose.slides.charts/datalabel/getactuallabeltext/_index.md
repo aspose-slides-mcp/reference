@@ -15,6 +15,10 @@ Returns actual label text based on DataLabelFormat settings or TextFrameForOverr
 public string GetActualLabelText()
 ```
 
+### Return Value
+
+The actual label text.
+
 ### See Also
 
 * class [DataLabel](../../datalabel)

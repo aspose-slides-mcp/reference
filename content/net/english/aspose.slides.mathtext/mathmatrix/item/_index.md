@@ -20,6 +20,10 @@ public IMathElement this[int row, int column] { get; set; }
 | row | The zero-based index of the row to get item |
 | column | The zero-based index of the column to get item |
 
+### Property Value
+
+The element at the specified index.
+
 ### Examples
 
 Example:

@@ -15,6 +15,10 @@ Allows to get base ILineParamSource interface. Read-only [`ILineParamSource`](..
 public ILineParamSource AsILineParamSource { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [ILineParamSource](../../ilineparamsource)

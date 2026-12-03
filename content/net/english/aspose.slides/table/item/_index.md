@@ -15,6 +15,11 @@ Returns the cell at the specified column and row indexes. Read-only [`Cell`](../
 public ICell this[int columnIndex, int rowIndex] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| columnIndex | The column index. |
+| rowIndex | The row index. |
+
 ### See Also
 
 * interface [ICell](../../icell)

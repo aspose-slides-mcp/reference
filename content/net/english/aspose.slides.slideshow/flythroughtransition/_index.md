@@ -3,7 +3,7 @@ title: FlyThroughTransition
 second_title: Aspose.Sildes for .NET API Reference
 description: Fly-through slide transition effect.
 type: docs
-weight: 10060
+weight: 10150
 url: /aspose.slides.slideshow/flythroughtransition/
 ---
 

@@ -15,6 +15,10 @@ Allows to get base ICellCollection interface. Read-only [`ICellCollection`](../.
 public ICellCollection AsICellCollection { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [ICellCollection](../../icellcollection)

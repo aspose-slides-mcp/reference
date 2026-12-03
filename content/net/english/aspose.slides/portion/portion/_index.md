@@ -31,6 +31,10 @@ Initializes a new instance of the Portion class.
 public Portion(string str)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| str | String | The str. |
+
 ### See Also
 
 * class [Portion](../../portion)
@@ -46,6 +50,10 @@ Initializes a new instance of the Portion class.
 ```csharp
 public Portion(Portion portion)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| portion | Portion | The portion. |
 
 ### See Also
 

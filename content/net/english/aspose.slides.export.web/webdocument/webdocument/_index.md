@@ -19,10 +19,6 @@ public WebDocument(WebDocumentOptions options)
 | --- | --- | --- |
 | options | WebDocumentOptions | Options set for the document. |
 
-### Return Value
-
-A new instance of [`WebDocument`](../../webdocument).
-
 ### See Also
 
 * class [WebDocumentOptions](../../webdocumentoptions)

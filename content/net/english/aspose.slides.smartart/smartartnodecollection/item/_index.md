@@ -19,7 +19,7 @@ public ISmartArtNode this[int index] { get; }
 | --- | --- |
 | index | The zero-based index of the element |
 
-### Return Value
+### Property Value
 
 The SmartArt node
 

@@ -74,8 +74,8 @@ public CellInvalidFormulaException(string message, string reference)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| message | String |  |
-| reference | String |  |
+| message | String | The message. |
+| reference | String | The reference. |
 
 ### See Also
 

@@ -15,6 +15,10 @@ Gets document properties of binded presentation.
 public IDocumentProperties ReadDocumentProperties()
 ```
 
+### Return Value
+
+The document properties.
+
 ### See Also
 
 * interface [IDocumentProperties](../../idocumentproperties)

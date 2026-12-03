@@ -3,7 +3,7 @@ title: IExtraColorSchemeCollection
 second_title: Aspose.Sildes for .NET API Reference
 description: Represents a collection of additional color schemes.
 type: docs
-weight: 11240
+weight: 11330
 url: /aspose.slides.theme/iextracolorschemecollection/
 ---
 

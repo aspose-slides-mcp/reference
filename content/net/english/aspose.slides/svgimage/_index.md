@@ -3,7 +3,7 @@ title: SvgImage
 second_title: Aspose.Sildes for .NET API Reference
 description: Represents an SVG image.
 type: docs
-weight: 10820
+weight: 10910
 url: /aspose.slides/svgimage/
 ---
 

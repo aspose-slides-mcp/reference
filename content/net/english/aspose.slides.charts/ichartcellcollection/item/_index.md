@@ -19,7 +19,7 @@ public IChartDataCell this[int index] { get; }
 | --- | --- |
 | index | Index of a cell. |
 
-### Return Value
+### Property Value
 
 Cell with data.
 

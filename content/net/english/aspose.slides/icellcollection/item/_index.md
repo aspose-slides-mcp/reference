@@ -15,6 +15,10 @@ Returns a cell by it's position. Read-only [`ICell`](../../icell).
 public ICell this[int index] { get; }
 ```
 
+| Parameter | Description |
+| --- | --- |
+| index | The zero-based index. |
+
 ### Remarks
 
 One CellEx object can be returned for several indexes in case cell is merged.

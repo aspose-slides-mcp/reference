@@ -15,6 +15,11 @@ Adds the embedded font Keep in mind when copying any fonts that most fonts are c
 public void AddEmbeddedFont(IFontData fontData, EmbedFontCharacters embedFontRule)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fontData | IFontData | The font data. |
+| embedFontRule | EmbedFontCharacters | The embed font rule. |
+
 ### See Also
 
 * interface [IFontData](../../ifontdata)
@@ -32,6 +37,11 @@ Adds the embedded font Keep in mind when copying any fonts that most fonts are c
 ```csharp
 public void AddEmbeddedFont(byte[] fontData, EmbedFontCharacters embedFontRule)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fontData | Byte[] | The array of byte items. |
+| embedFontRule | EmbedFontCharacters | The embed font rule. |
 
 ### See Also
 

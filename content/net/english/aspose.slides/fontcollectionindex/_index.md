@@ -19,9 +19,9 @@ public enum FontCollectionIndex : byte
 
 | Name | Value | Description |
 | --- | --- | --- |
-| None | `0` |  |
-| Minor | `1` |  |
-| Major | `2` |  |
+| None | `0` | None font collection index. |
+| Minor | `1` | Minor font collection index. |
+| Major | `2` | Major font collection index. |
 
 ### See Also
 

@@ -1,7 +1,7 @@
 ---
 title: SetBlurEffect
 second_title: Aspose.Sildes for .NET API Reference
-description: Sets blur effect.
+description: Sets the blur effect. The radius must be finite and non-negative. The maximum radius is approximately 169093.2 points 2147483647 EMUs.
 type: docs
 weight: 270
 url: /aspose.slides/ieffectformat/setblureffect/
@@ -9,7 +9,7 @@ url: /aspose.slides/ieffectformat/setblureffect/
 
 ## IEffectFormat.SetBlurEffect method
 
-Sets blur effect.
+Sets the blur effect. The radius must be finite and non-negative. The maximum radius is approximately 169,093.2 points (2,147,483,647 EMUs).
 
 ```csharp
 public void SetBlurEffect(double radius, bool grow)
@@ -17,8 +17,14 @@ public void SetBlurEffect(double radius, bool grow)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| radius | Double | Radius. |
-| grow | Boolean | Grow. |
+| radius | Double | The blur radius, in points. |
+| grow | Boolean | `true` to allow the blur to extend beyond the object's original bounds, or `false` to keep it within those bounds. |
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| ArgumentOutOfRangeException | *radius* is negative, NaN, or infinite, or its value exceeds MaxValue after conversion to EMUs. |
 
 ### See Also
 

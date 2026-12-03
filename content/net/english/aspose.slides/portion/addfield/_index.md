@@ -15,6 +15,10 @@ Converts this portion to the automaticaly updated field.
 public void AddField(IFieldType fieldType)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldType | IFieldType | The field type. |
+
 ### See Also
 
 * interface [IFieldType](../../ifieldtype)

@@ -50,7 +50,7 @@ public interface IEffectFormat : IEffectParamSource
 | [EnableReflectionEffect](../../aspose.slides/ieffectformat/enablereflectioneffect)() | Enables reflection effect. |
 | [EnableSoftEdgeEffect](../../aspose.slides/ieffectformat/enablesoftedgeeffect)() | Enables soft edge effect. |
 | [GetEffective](../../aspose.slides/ieffectformat/geteffective)() | Gets effective effect formatting data with the inheritance applied. |
-| [SetBlurEffect](../../aspose.slides/ieffectformat/setblureffect)(double, bool) | Sets blur effect. |
+| [SetBlurEffect](../../aspose.slides/ieffectformat/setblureffect)(double, bool) | Sets the blur effect. The radius must be finite and non-negative. The maximum radius is approximately 169,093.2 points (2,147,483,647 EMUs). |
 
 ### See Also
 

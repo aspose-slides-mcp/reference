@@ -26,7 +26,7 @@ public class WebDocument
 | Name | Description |
 | --- | --- |
 | [Global](../../aspose.slides.export.web/webdocument/global) { get; } | Returns global storage of the document. Read-only [`Storage`](../storage). |
-| [Input](../../aspose.slides.export.web/webdocument/input) { get; } |  |
+| [Input](../../aspose.slides.export.web/webdocument/input) { get; } | Returns collection of input elements (templates) of the document. Read-only [`Input`](./input). |
 | [Output](../../aspose.slides.export.web/webdocument/output) { get; } | Returns collection of output elements of the document. Read-only [`Output`](./output). |
 
 ## Methods

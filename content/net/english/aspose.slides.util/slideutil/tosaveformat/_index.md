@@ -27,7 +27,7 @@ The corresponding [`SaveFormat`](../../../aspose.slides.export/saveformat) value
 
 | exception | condition |
 | --- | --- |
-| ArgumentException |  |
+| ArgumentException | Thrown when the argument is invalid. |
 
 ### See Also
 

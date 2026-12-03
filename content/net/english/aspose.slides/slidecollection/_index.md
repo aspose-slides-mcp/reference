@@ -3,7 +3,7 @@ title: SlideCollection
 second_title: Aspose.Sildes for .NET API Reference
 description: Represents a collection of a slides.
 type: docs
-weight: 9990
+weight: 10080
 url: /aspose.slides/slidecollection/
 ---
 
@@ -65,7 +65,7 @@ public sealed class SlideCollection : DomObject<Presentation>, ISlideCollection
 | [Reorder](../../aspose.slides/slidecollection/reorder#reorder)(int, ISlide) | Moves slide from the collection to the specified position. |
 | [Reorder](../../aspose.slides/slidecollection/reorder#reorder_1)(int, params ISlide[]) | Moves slides from the collection to the specified position. Slides will be placed starting from index in order they appear in list. |
 | [ToArray](../../aspose.slides/slidecollection/toarray#toarray)() | Creates and returns an array with all slides in it. |
-| [ToArray](../../aspose.slides/slidecollection/toarray#toarray_1)(int, int) | Creates and returns an array with all slides from the specified range in it. An index of a first slide to add.A number of slides to add. |
+| [ToArray](../../aspose.slides/slidecollection/toarray#toarray_1)(int, int) | Creates and returns an array with all slides from the specified range in it. |
 
 ### See Also
 

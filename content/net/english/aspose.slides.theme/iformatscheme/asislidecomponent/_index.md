@@ -15,6 +15,10 @@ Allows to get base ISlideComponent interface. Read-only [`ISlideComponent`](../.
 public ISlideComponent AsISlideComponent { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [ISlideComponent](../../../aspose.slides/islidecomponent)

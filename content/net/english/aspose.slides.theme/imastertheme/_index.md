@@ -3,7 +3,7 @@ title: IMasterTheme
 second_title: Aspose.Sildes for .NET API Reference
 description: Represents a master theme.
 type: docs
-weight: 11330
+weight: 11420
 url: /aspose.slides.theme/imastertheme/
 ---
 

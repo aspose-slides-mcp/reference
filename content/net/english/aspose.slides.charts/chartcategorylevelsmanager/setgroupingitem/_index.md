@@ -15,6 +15,11 @@ Sets grouping item for defined level.
 public void SetGroupingItem(int level, object value)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| level | Int32 | The level. |
+| value | Object | The value. |
+
 ### See Also
 
 * class [ChartCategoryLevelsManager](../../chartcategorylevelsmanager)

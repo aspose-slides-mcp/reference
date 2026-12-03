@@ -19,7 +19,7 @@ public IPPImage this[int index] { get; }
 | --- | --- |
 | index | Index. |
 
-### Return Value
+### Property Value
 
 Image.
 

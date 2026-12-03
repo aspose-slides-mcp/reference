@@ -19,6 +19,10 @@ public string this[string name] { get; set; }
 | --- | --- |
 | name | Name of property. |
 
+### Property Value
+
+The element at the specified index.
+
 ### See Also
 
 * class [ControlPropertiesCollection](../../controlpropertiescollection)

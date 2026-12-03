@@ -15,6 +15,14 @@ Create an image from the file .
 public static IImage FromFile(string filename)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| filename | String | The file name. |
+
+### Return Value
+
+The image.
+
 ### See Also
 
 * interface [IImage](../../iimage)
@@ -31,6 +39,15 @@ Create an image from the file
 ```csharp
 public static IImage FromFile(string filename, bool useEmbeddedColorManagement)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| filename | String | The file name. |
+| useEmbeddedColorManagement | Boolean | A value indicating whether the use embedded color management flag is set. |
+
+### Return Value
+
+The image.
 
 ### See Also
 

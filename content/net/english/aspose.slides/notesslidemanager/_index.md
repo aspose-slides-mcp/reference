@@ -3,7 +3,7 @@ title: NotesSlideManager
 second_title: Aspose.Sildes for .NET API Reference
 description: Notes slide manager.
 type: docs
-weight: 9180
+weight: 9270
 url: /aspose.slides/notesslidemanager/
 ---
 

@@ -3,7 +3,7 @@ title: ISideDirectionTransition
 second_title: Aspose.Sildes for .NET API Reference
 description: Side direction slide transition effect.
 type: docs
-weight: 10210
+weight: 10300
 url: /aspose.slides.slideshow/isidedirectiontransition/
 ---
 

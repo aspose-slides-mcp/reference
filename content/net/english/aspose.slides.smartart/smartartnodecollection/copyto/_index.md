@@ -17,8 +17,8 @@ public void CopyTo(Array array, int index)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| array | Array |  |
-| index | Int32 |  |
+| array | Array | The array. |
+| index | Int32 | The zero-based index. |
 
 ### See Also
 

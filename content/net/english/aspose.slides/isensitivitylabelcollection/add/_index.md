@@ -23,6 +23,10 @@ public ISensitivityLabel Add(string id, Guid siteId, bool isEnabled,
 | isEnabled | Boolean | Flag indicates whether the sensitivity label is enabled. |
 | methodType | SensitivityLabelAssignmentType | The assignment method for the sensitivity label. |
 
+### Return Value
+
+The sensitivity label.
+
 ### See Also
 
 * interface [ISensitivityLabel](../../isensitivitylabel)

@@ -15,6 +15,10 @@ Returns a basic placeholder shape (shape from the layout and/or master slide tha
 public IShape GetBasePlaceholder()
 ```
 
+### Return Value
+
+The base placeholder.
+
 ### Examples
 
 ```csharp

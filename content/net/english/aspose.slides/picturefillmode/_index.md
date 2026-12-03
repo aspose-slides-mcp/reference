@@ -3,7 +3,7 @@ title: PictureFillMode
 second_title: Aspose.Sildes for .NET API Reference
 description: Determines how picture will fill area.
 type: docs
-weight: 9420
+weight: 9510
 url: /aspose.slides/picturefillmode/
 ---
 
@@ -19,8 +19,8 @@ public enum PictureFillMode
 
 | Name | Value | Description |
 | --- | --- | --- |
-| Tile | `0` |  |
-| Stretch | `1` |  |
+| Tile | `0` | Tile picture fill mode. |
+| Stretch | `1` | Stretch picture fill mode. |
 
 ### See Also
 

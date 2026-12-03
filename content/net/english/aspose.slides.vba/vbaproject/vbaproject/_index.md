@@ -31,6 +31,10 @@ This constructor loads VBA project from binary representation of OLE container.
 public VbaProject(byte[] data)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| data | Byte[] | The data. |
+
 ### See Also
 
 * class [VbaProject](../../vbaproject)

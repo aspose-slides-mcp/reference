@@ -20,7 +20,7 @@ public class OleEmbeddedDataInfo : IOleEmbeddedDataInfo
 | Name | Description |
 | --- | --- |
 | [OleEmbeddedDataInfo](oleembeddeddatainfo#constructor)() | Creates new embedded data info for OLE object. |
-| [OleEmbeddedDataInfo](oleembeddeddatainfo#constructor_1)(byte[], string) | Creates a new instance of an embedded data info for OLE object. File data of an embedded OLE object Byte[].File extension for the current embedded OLE object String. |
+| [OleEmbeddedDataInfo](oleembeddeddatainfo#constructor_1)(byte[], string) | Creates a new instance of an embedded data info for OLE object. |
 
 ## Properties
 

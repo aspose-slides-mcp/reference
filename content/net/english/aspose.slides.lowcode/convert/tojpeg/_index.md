@@ -24,7 +24,7 @@ public static void ToJpeg(Presentation pres, string outputFileName)
 
 | exception | condition |
 | --- | --- |
-| ArgumentException |  |
+| ArgumentException | Thrown when the argument is invalid. |
 
 ### Examples
 
@@ -60,7 +60,7 @@ public static void ToJpeg(Presentation pres, string outputFileName, Size imageSi
 
 | exception | condition |
 | --- | --- |
-| ArgumentException |  |
+| ArgumentException | Thrown when the argument is invalid. |
 
 ### Examples
 
@@ -98,7 +98,7 @@ public static void ToJpeg(Presentation pres, string outputFileName, float scale,
 
 | exception | condition |
 | --- | --- |
-| ArgumentException |  |
+| ArgumentException | Thrown when the argument is invalid. |
 
 ### Examples
 

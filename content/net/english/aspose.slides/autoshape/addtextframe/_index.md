@@ -19,6 +19,10 @@ public ITextFrame AddTextFrame(string text)
 | --- | --- | --- |
 | text | String | Default text for a new TextFrame. |
 
+### Return Value
+
+The added text frame.
+
 ### Examples
 
 The following sample code shows how to add watermark text in PowerPoint Presentation.

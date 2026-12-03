@@ -15,6 +15,10 @@ Remove effect for the specified shape.
 public void RemoveByShape(IShape shape)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| shape | IShape | The shape. |
+
 ### See Also
 
 * interface [IShape](../../../aspose.slides/ishape)

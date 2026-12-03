@@ -18,11 +18,11 @@ public void Insert(int index, MotionCommandPathType type, PointF[] pts,
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | Int32 |  |
-| type | MotionCommandPathType |  |
-| pts | PointF[] |  |
-| ptsType | MotionPathPointsType |  |
-| bRelativeCoord | Boolean |  |
+| index | Int32 | The zero-based index. |
+| type | MotionCommandPathType | The type. |
+| pts | PointF[] | The array of point f items. |
+| ptsType | MotionPathPointsType | The pts type. |
+| bRelativeCoord | Boolean | A value indicating whether the b relative coord flag is set. |
 
 ### See Also
 

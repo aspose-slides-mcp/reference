@@ -15,6 +15,10 @@ If DataSourceType property is DataSourceType.Worksheet then this method returns 
 public string GetCellsAddressInWorkbook()
 ```
 
+### Return Value
+
+The cells address in workbook.
+
 ### See Also
 
 * class [StringChartValue](../../stringchartvalue)

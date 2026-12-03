@@ -16,6 +16,12 @@ public MathRightSubSuperscriptElement(IMathElement baseArg, IMathElement subScri
     IMathElement superScript)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| baseArg | IMathElement | The base argument. |
+| subScript | IMathElement | The sub script. |
+| superScript | IMathElement | The super script. |
+
 ### See Also
 
 * interface [IMathElement](../../imathelement)

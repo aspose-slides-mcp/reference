@@ -15,6 +15,10 @@ Copy color format from "color".
 public void CopyFrom(IColorFormat color)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| color | IColorFormat | The color. |
+
 ### See Also
 
 * interface [IColorFormat](../../icolorformat)

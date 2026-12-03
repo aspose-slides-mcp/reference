@@ -15,6 +15,10 @@ Allows to get base IEffectEffectiveData interface. Read-only [`IEffectEffectiveD
 public IEffectEffectiveData AsIEffectEffectiveData { get; }
 ```
 
+### Remarks
+
+This is for COM compatibility.
+
 ### See Also
 
 * interface [IEffectEffectiveData](../../ieffecteffectivedata)
